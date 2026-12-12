@@ -22,6 +22,9 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    # Twelve Data is paced to the Basic plan's 8 credits/minute, so a run
+    # takes roughly 15-20 minutes.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,7 +44,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/prices.json data/reactions.json data/td_earnings.json data/td_usage.json data/fmp_calendar.json data/fmp_surprises.json data/transcripts
+          # Stage whatever the fetch scripts wrote under data/. Listing files
+          # by name failed every run: git add stops with "pathspec did not
+          # match" when a fetch module (fail-soft) did not write its file.
+          git add -A data/
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else

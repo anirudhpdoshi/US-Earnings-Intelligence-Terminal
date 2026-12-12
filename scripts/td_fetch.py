@@ -35,6 +35,8 @@ import csv
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -55,15 +57,47 @@ def scrub(text):
     return text.replace(KEY, "***") if KEY else text
 
 
-def get(path, params):
+# Basic (free) plan: 8 API credits per minute, 800 per day. A batched call
+# costs one credit per symbol, so a 50-symbol /quote (50 credits) was always
+# refused with HTTP 429. Every call now goes through a per-minute pacer.
+PER_MINUTE = 8
+QUOTE_CHUNK = 8          # symbols per /quote call (= credits per call)
+HISTORY_PER_RUN = 40     # /time_series calls per run (bootstrap spreads over runs)
+_spent = []              # (monotonic time, credits) within the last minute
+
+
+def _pace(cost):
+    """Sleep until `cost` more credits fit in the rolling 60-second window."""
+    cost = min(cost, PER_MINUTE)
+    while True:
+        now = time.monotonic()
+        while _spent and now - _spent[0][0] >= 61:
+            _spent.pop(0)
+        if sum(c for _, c in _spent) + cost <= PER_MINUTE:
+            _spent.append((now, cost))
+            return
+        time.sleep(max(0.5, 61 - (now - _spent[0][0])))
+
+
+def get(path, params, cost=1):
     global calls
     params = dict(params)
     params["apikey"] = KEY
     url = API + path + "?" + urllib.parse.urlencode(params)
-    calls += 1
-    req = urllib.request.Request(url, headers={"User-Agent": "earnings-terminal-actions/1.0"})
-    with urllib.request.urlopen(req, timeout=45) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    for attempt in (1, 2):
+        _pace(cost)
+        calls += 1
+        req = urllib.request.Request(url, headers={"User-Agent": "earnings-terminal-actions/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt == 1:
+                print(f"{path}: 429 rate limit; waiting 65s and retrying once")
+                _spent.clear()
+                time.sleep(65)
+                continue
+            raise
 
 
 def now_iso():
@@ -104,9 +138,13 @@ def main():
     if isinstance(usage, dict) and usage.get("status") == "error":
         print(f"ERROR: Twelve Data rejected the key: {scrub(str(usage.get('message')))}", file=sys.stderr)
         return 2
-    used = usage.get("current_day_usage")
-    limit = usage.get("daily_limit")
-    print(f"api_usage: used_today={used} daily_limit={limit} plan={usage.get('plan_category')}/{usage.get('plan_id')}")
+    # Field names per Twelve Data's /api_usage docs (daily_* only on Basic).
+    used = usage.get("daily_usage", usage.get("current_day_usage"))
+    limit = usage.get("plan_daily_limit", usage.get("daily_limit"))
+    global PER_MINUTE
+    if isinstance(usage.get("plan_limit"), int) and usage["plan_limit"] > 0:
+        PER_MINUTE = usage["plan_limit"]
+    print(f"api_usage: used_today={used} daily_limit={limit} per_minute={PER_MINUTE} plan={usage.get('plan_category')}")
     write_json("data/td_usage.json", {"checked_at": now_iso(), "current_day_usage": used,
                                       "daily_limit": limit, "hard_cap_guard": DAILY_HARD_CAP})
     if isinstance(used, (int, float)) and used >= STOP_AT:
@@ -118,10 +156,11 @@ def main():
 
     # 2) Batched quotes ----------------------------------------------------
     quotes = {}
-    for i in range(0, len(tickers), 50):
-        chunk = tickers[i:i + 50]
+    chunk_size = max(1, min(QUOTE_CHUNK, PER_MINUTE))
+    for i in range(0, len(tickers), chunk_size):
+        chunk = tickers[i:i + chunk_size]
         try:
-            resp = get("/quote", {"symbol": ",".join(chunk)})
+            resp = get("/quote", {"symbol": ",".join(chunk)}, cost=len(chunk))
         except Exception as e:
             print(f"quote chunk {i}: FAILED {type(e).__name__}: {scrub(str(e))}")
             continue
@@ -203,7 +242,11 @@ def main():
     # 4) Earnings-date cross-check (one batched call, fail-soft) ------------
     td_earn = {}
     try:
-        er = get("/earnings", {"symbol": ",".join(tickers)})
+        if len(tickers) > PER_MINUTE:
+            # One credit per symbol: a 100-symbol batch can never fit in the
+            # Basic plan's per-minute allowance (and returned 403 there).
+            raise RuntimeError(f"skipped: {len(tickers)} symbols exceed {PER_MINUTE} credits/minute")
+        er = get("/earnings", {"symbol": ",".join(tickers)}, cost=len(tickers))
         if isinstance(er, dict) and er.get("earnings"):
             trimmed = {}
             for sym, rows in er["earnings"].items():
@@ -240,8 +283,8 @@ def main():
         if isinstance(used, (int, float)) and used + calls >= STOP_AT:
             print("Budget guard reached during history fetch; remaining tickers keep prior history.")
             break
-        if fetched >= 110:
-            print("History fetch cap (110/run) reached; remaining tickers keep prior history.")
+        if fetched >= HISTORY_PER_RUN:
+            print(f"History fetch cap ({HISTORY_PER_RUN}/run) reached; remaining tickers keep prior history.")
             break
         try:
             ts = get("/time_series", {"symbol": tk, "interval": "1day", "outputsize": 45})
