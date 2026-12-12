@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-10-30T11:39:08Z",
+ "generated_at": "2026-12-12T17:09:21Z",
  "by_ticker": {
   "NVDA": {
-   "asof": "2026-07-26",
-   "filed": "2026-08-26",
+   "asof": "2026-10-25",
+   "filed": "2026-12-09",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 33366.0,
-   "lt_noncurrent_m": 32366.0,
-   "current_m": 1000.0,
-   "cash_m": 22443.0,
-   "net_debt_m": 10923.0,
+   "total_debt_m": 32371.0,
+   "lt_noncurrent_m": 32371.0,
+   "current_m": 0.0,
+   "cash_m": 29089.0,
+   "net_debt_m": 3282.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -17,14 +17,10 @@
    "eff_rate_pct": null,
    "eff_basis": null,
    "raised_ytd_m": 24896.0,
-   "repaid_ytd_m": null,
+   "repaid_ytd_m": 1000.0,
    "raised_fy_m": null,
    "repaid_fy_m": 0.0,
    "series": [
-    [
-     "2024-10-27",
-     8462.0
-    ],
     [
      "2025-01-26",
      8463.0
@@ -52,43 +48,43 @@
     [
      "2026-07-26",
      33366.0
+    ],
+    [
+     "2026-10-25",
+     32371.0
     ]
    ],
    "sector": "Technology",
    "maturity": null,
-   "shares_out": 24100000000,
+   "shares_out": 24000000000,
    "invest": {
-    "capex_ytd_m": 4434.0,
-    "ppe_net_m": 14285.0,
-    "securities_m": 46900.0,
+    "capex_ytd_m": 8856.0,
+    "ppe_net_m": 19227.0,
+    "securities_m": 36200.0,
     "equity_inv_m": null,
-    "acq_ytd_m": 298.0
+    "acq_ytd_m": 3031.0
    }
   },
   "AAPL": {
-   "asof": "2026-06-27",
-   "filed": "2026-07-31",
+   "asof": "2026-09-26",
+   "filed": "2026-11-03",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 82347.0,
-   "lt_noncurrent_m": 71340.0,
-   "current_m": 11007.0,
-   "cash_m": 39544.0,
-   "net_debt_m": 42803.0,
+   "total_debt_m": 78114.0,
+   "lt_noncurrent_m": 68208.0,
+   "current_m": 9906.0,
+   "cash_m": 36305.0,
+   "net_debt_m": 41809.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": 0.0,
-   "repaid_ytd_m": 8146.0,
-   "raised_fy_m": 4481.0,
-   "repaid_fy_m": 10932.0,
+   "raised_ytd_m": null,
+   "repaid_ytd_m": null,
+   "raised_fy_m": 0.0,
+   "repaid_fy_m": 12396.0,
    "series": [
-    [
-     "2024-09-28",
-     96662.0
-    ],
     [
      "2024-12-28",
      94804.0
@@ -116,26 +112,30 @@
     [
      "2026-06-27",
      82347.0
+    ],
+    [
+     "2026-09-26",
+     78114.0
     ]
    ],
    "sector": "Technology",
    "maturity": {
     "buckets": {
-     "next12": 12393.0,
-     "y2": 10078.0,
-     "y3": 9300.0,
-     "y4": 5235.0,
-     "y5": 4972.0,
-     "after5": 49303.0
+     "next12": 9991.0,
+     "y2": 9300.0,
+     "y3": 5175.0,
+     "y4": 4956.0,
+     "y5": 3750.0,
+     "after5": 45506.0
     },
     "family": "long-term debt",
-    "asof": "2025-09-27"
+    "asof": "2026-09-26"
    },
-   "shares_out": 14594180000,
+   "shares_out": 14532182000,
    "invest": {
-    "capex_ytd_m": 6799.0,
-    "ppe_net_m": 51431.0,
-    "securities_m": 106973.0,
+    "capex_ytd_m": 9041.0,
+    "ppe_net_m": 52084.0,
+    "securities_m": 100630.0,
     "equity_inv_m": null,
     "acq_ytd_m": null
    }
@@ -593,6 +593,9 @@
     "acq_ytd_m": null
    }
   },
+  "BRK.B": {
+   "status": "no_xbrl_debt"
+  },
   "LLY": {
    "asof": "2026-09-30",
    "filed": "2026-10-29",
@@ -658,29 +661,25 @@
    }
   },
   "WMT": {
-   "asof": "2026-07-31",
-   "filed": "2026-08-28",
+   "asof": "2026-10-31",
+   "filed": "2026-11-30",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 50411.0,
-   "lt_noncurrent_m": 36462.0,
-   "current_m": 13949.0,
-   "cash_m": 11529.0,
-   "net_debt_m": 38882.0,
-   "interest_ytd_m": 711.0,
-   "interest_days": 180,
+   "total_debt_m": 57460.0,
+   "lt_noncurrent_m": 41962.0,
+   "current_m": 15498.0,
+   "cash_m": 13432.0,
+   "net_debt_m": 44028.0,
+   "interest_ytd_m": 1359.0,
+   "interest_days": 272,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 3.17,
+   "eff_rate_pct": 3.78,
    "eff_basis": "ytd",
-   "raised_ytd_m": 4230.0,
-   "repaid_ytd_m": 2303.0,
+   "raised_ytd_m": 10769.0,
+   "repaid_ytd_m": 3553.0,
    "raised_fy_m": 3983.0,
    "repaid_fy_m": 2625.0,
    "series": [
-    [
-     "2024-10-31",
-     40470.0
-    ],
     [
      "2025-01-31",
      39067.0
@@ -708,6 +707,10 @@
     [
      "2026-07-31",
      50411.0
+    ],
+    [
+     "2026-10-31",
+     57460.0
     ]
    ],
    "sector": "Consumer Staples",
@@ -723,20 +726,20 @@
     "family": "long-term debt",
     "asof": "2026-01-31"
    },
-   "shares_out": 7933746241,
+   "shares_out": 7918469898,
    "invest": {
-    "capex_ytd_m": 14181.0,
-    "ppe_net_m": 142482.0,
+    "capex_ytd_m": 22621.0,
+    "ppe_net_m": 146694.0,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": null
+    "acq_ytd_m": 998.0
    }
   },
   "JPM": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-06",
+   "asof": "2026-09-30",
+   "filed": "2026-11-03",
    "basis": "LT debt & finance leases incl. current maturities",
-   "total_debt_m": 532953.0,
+   "total_debt_m": 531499.0,
    "lt_noncurrent_m": null,
    "current_m": null,
    "cash_m": null,
@@ -752,10 +755,6 @@
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-09-30",
-     460795.0
-    ],
     [
      "2024-12-31",
      454311.0
@@ -783,11 +782,15 @@
     [
      "2026-06-30",
      532953.0
+    ],
+    [
+     "2026-09-30",
+     531499.0
     ]
    ],
    "sector": "Financials",
    "maturity": null,
-   "shares_out": 2658186195,
+   "shares_out": 2655609509,
    "invest": {
     "capex_ytd_m": null,
     "ppe_net_m": null,
@@ -797,33 +800,25 @@
    }
   },
   "V": {
-   "asof": "2026-03-31",
-   "filed": "2026-04-29",
+   "asof": "2026-09-30",
+   "filed": "2026-11-05",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 23976.0,
-   "lt_noncurrent_m": 22417.0,
-   "current_m": 1559.0,
-   "cash_m": 12404.0,
-   "net_debt_m": 11572.0,
+   "total_debt_m": 22071.0,
+   "lt_noncurrent_m": 19355.0,
+   "current_m": 2716.0,
+   "cash_m": 12938.0,
+   "net_debt_m": 9133.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": 2995.0,
-   "repaid_ytd_m": 4000.0,
-   "raised_fy_m": 3924.0,
-   "repaid_fy_m": 0.0,
+   "raised_ytd_m": null,
+   "repaid_ytd_m": null,
+   "raised_fy_m": 2995.0,
+   "repaid_fy_m": 5565.0,
    "series": [
-    [
-     "2024-06-30",
-     20602.0
-    ],
-    [
-     "2024-09-30",
-     20836.0
-    ],
     [
      "2024-12-31",
      20609.0
@@ -847,26 +842,34 @@
     [
      "2026-03-31",
      23976.0
+    ],
+    [
+     "2026-06-30",
+     23858.0
+    ],
+    [
+     "2026-09-30",
+     22071.0
     ]
    ],
    "sector": "Financials",
    "maturity": {
     "buckets": {
-     "next12": 5587.0,
-     "y2": 2750.0,
-     "y3": 1470.0,
-     "y4": 1176.0,
-     "y5": 1500.0,
-     "after5": 12909.0
+     "next12": 2750.0,
+     "y2": 1416.0,
+     "y3": 2033.0,
+     "y4": 1500.0,
+     "y5": 1750.0,
+     "after5": 13137.0
     },
     "family": "long-term debt",
-    "asof": "2025-09-30"
+    "asof": "2026-09-30"
    },
    "shares_out": 469280842,
    "invest": {
-    "capex_ytd_m": 761.0,
-    "ppe_net_m": 4778.0,
-    "securities_m": 1393.0,
+    "capex_ytd_m": 1671.0,
+    "ppe_net_m": 5066.0,
+    "securities_m": 850.0,
     "equity_inv_m": null,
     "acq_ytd_m": 705.0
    }
@@ -947,22 +950,22 @@
    }
   },
   "XOM": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-03",
+   "asof": "2026-09-30",
+   "filed": "2026-11-02",
    "basis": "LT debt & finance leases (noncurrent as reported)",
-   "total_debt_m": 32229.0,
-   "lt_noncurrent_m": 32229.0,
+   "total_debt_m": 29727.0,
+   "lt_noncurrent_m": 29727.0,
    "current_m": null,
-   "cash_m": 10588.0,
-   "net_debt_m": 21641.0,
-   "interest_ytd_m": 522.0,
-   "interest_days": 180,
+   "cash_m": 12153.0,
+   "net_debt_m": 17574.0,
+   "interest_ytd_m": 705.0,
+   "interest_days": 272,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 3.18,
+   "eff_rate_pct": 2.96,
    "eff_basis": "ytd",
-   "raised_ytd_m": 894.0,
-   "repaid_ytd_m": 135.0,
+   "raised_ytd_m": 1078.0,
+   "repaid_ytd_m": 1893.0,
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
@@ -973,16 +976,20 @@
     [
      "2026-06-30",
      32229.0
+    ],
+    [
+     "2026-09-30",
+     29727.0
     ]
    ],
    "sector": "Energy",
    "maturity": null,
-   "shares_out": 4111911960,
+   "shares_out": 4079222444,
    "invest": {
-    "capex_ytd_m": 12997.0,
-    "ppe_net_m": 296298.0,
+    "capex_ytd_m": 20175.0,
+    "ppe_net_m": 296955.0,
     "securities_m": null,
-    "equity_inv_m": 33324.0,
+    "equity_inv_m": 32834.0,
     "acq_ytd_m": null
    }
   },
@@ -1137,29 +1144,25 @@
    }
   },
   "AMD": {
-   "asof": "2026-06-27",
-   "filed": "2026-08-05",
+   "asof": "2026-09-26",
+   "filed": "2026-11-04",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 3226.0,
-   "lt_noncurrent_m": 2351.0,
-   "current_m": 875.0,
-   "cash_m": 5086.0,
-   "net_debt_m": -1860.0,
-   "interest_ytd_m": 74.0,
-   "interest_days": 181,
+   "total_debt_m": 7079.0,
+   "lt_noncurrent_m": 7079.0,
+   "current_m": 0.0,
+   "cash_m": 7404.0,
+   "net_debt_m": -325.0,
+   "interest_ytd_m": 136.0,
+   "interest_days": 272,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 6.03,
+   "eff_rate_pct": 4.15,
    "eff_basis": "ytd",
-   "raised_ytd_m": 0.0,
+   "raised_ytd_m": 4726.0,
    "repaid_ytd_m": null,
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-09-28",
-     1720.0
-    ],
     [
      "2024-12-28",
      1721.0
@@ -1187,6 +1190,10 @@
     [
      "2026-06-27",
      3226.0
+    ],
+    [
+     "2026-09-26",
+     7079.0
     ]
    ],
    "sector": "Technology",
@@ -1201,12 +1208,12 @@
     "family": "long-term debt",
     "asof": "2025-12-27"
    },
-   "shares_out": 1632475042,
+   "shares_out": 1640087251,
    "invest": {
-    "capex_ytd_m": 1197.0,
-    "ppe_net_m": 3439.0,
-    "securities_m": 11426.0,
-    "equity_inv_m": 302.0,
+    "capex_ytd_m": 1845.0,
+    "ppe_net_m": 3929.0,
+    "securities_m": 14107.0,
+    "equity_inv_m": 306.0,
     "acq_ytd_m": 129.0
    }
   },
@@ -1360,29 +1367,25 @@
    }
   },
   "HD": {
-   "asof": "2026-08-02",
-   "filed": "2026-08-25",
+   "asof": "2026-11-01",
+   "filed": "2026-11-20",
    "basis": "LT debt & finance leases incl. current portion",
-   "total_debt_m": 48648.0,
-   "lt_noncurrent_m": 43951.0,
-   "current_m": 4697.0,
-   "cash_m": 2085.0,
-   "net_debt_m": 46563.0,
+   "total_debt_m": 46874.0,
+   "lt_noncurrent_m": 42929.0,
+   "current_m": 3945.0,
+   "cash_m": 1968.0,
+   "net_debt_m": 44906.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": 122.0,
+   "raised_ytd_m": 168.0,
    "repaid_ytd_m": null,
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-10-27",
-     53234.0
-    ],
     [
      "2025-02-02",
      53067.0
@@ -1410,6 +1413,10 @@
     [
      "2026-08-02",
      48648.0
+    ],
+    [
+     "2026-11-01",
+     46874.0
     ]
    ],
    "sector": "Consumer Discretionary",
@@ -1425,13 +1432,13 @@
     "family": "long-term debt",
     "asof": "2026-02-01"
    },
-   "shares_out": 997689626,
+   "shares_out": 997852247,
    "invest": {
-    "capex_ytd_m": 1724.0,
+    "capex_ytd_m": 2679.0,
     "ppe_net_m": null,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": 1333.0
+    "acq_ytd_m": 1813.0
    }
   },
   "CVX": {
@@ -1500,7 +1507,7 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 1975771274,
+   "shares_out": 1965421686,
    "invest": {
     "capex_ytd_m": 17347.0,
     "ppe_net_m": null,
@@ -1510,10 +1517,10 @@
    }
   },
   "BAC": {
-   "asof": "2026-06-30",
-   "filed": "2026-07-31",
+   "asof": "2026-09-30",
+   "filed": "2026-10-30",
    "basis": "LongTermDebt as reported",
-   "total_debt_m": 339863.0,
+   "total_debt_m": 318687.0,
    "lt_noncurrent_m": null,
    "current_m": null,
    "cash_m": null,
@@ -1524,15 +1531,11 @@
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": 77366.0,
-   "repaid_ytd_m": 52000.0,
+   "raised_ytd_m": 97107.0,
+   "repaid_ytd_m": 83733.0,
    "raised_fy_m": 99867.0,
    "repaid_fy_m": 76031.0,
    "series": [
-    [
-     "2024-09-30",
-     296927.0
-    ],
     [
      "2024-12-31",
      283279.0
@@ -1560,6 +1563,10 @@
     [
      "2026-06-30",
      339863.0
+    ],
+    [
+     "2026-09-30",
+     318687.0
     ]
    ],
    "sector": "Financials",
@@ -1575,39 +1582,35 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 6992748365,
+   "shares_out": 6900209006,
    "invest": {
     "capex_ytd_m": null,
-    "ppe_net_m": 12788.0,
+    "ppe_net_m": 13906.0,
     "securities_m": null,
     "equity_inv_m": null,
     "acq_ytd_m": null
    }
   },
   "ABBV": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-03",
+   "asof": "2026-09-30",
+   "filed": "2026-11-03",
    "basis": "LT debt & finance leases incl. current portion",
-   "total_debt_m": 70822.0,
-   "lt_noncurrent_m": 62481.0,
-   "current_m": 8341.0,
-   "cash_m": 6569.0,
-   "net_debt_m": 64253.0,
-   "interest_ytd_m": 1463.0,
-   "interest_days": 180,
+   "total_debt_m": 80903.0,
+   "lt_noncurrent_m": 72230.0,
+   "current_m": 8673.0,
+   "cash_m": 10774.0,
+   "net_debt_m": 70129.0,
+   "interest_ytd_m": 2265.0,
+   "interest_days": 272,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 4.18,
+   "eff_rate_pct": 4.11,
    "eff_basis": "ytd",
-   "raised_ytd_m": 7991.0,
+   "raised_ytd_m": 17974.0,
    "repaid_ytd_m": null,
    "raised_fy_m": 3994.0,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-09-30",
-     71079.0
-    ],
     [
      "2024-12-31",
      67144.0
@@ -1635,6 +1638,10 @@
     [
      "2026-06-30",
      70822.0
+    ],
+    [
+     "2026-09-30",
+     80903.0
     ]
    ],
    "sector": "Healthcare",
@@ -1650,13 +1657,13 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 1767117285,
+   "shares_out": 1767616306,
    "invest": {
-    "capex_ytd_m": 587.0,
-    "ppe_net_m": 5796.0,
+    "capex_ytd_m": 888.0,
+    "ppe_net_m": 5941.0,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": 0.0
+    "acq_ytd_m": 10594.0
    }
   },
   "NFLX": {
@@ -1873,29 +1880,25 @@
    }
   },
   "CSCO": {
-   "asof": "2026-07-25",
-   "filed": "2026-09-02",
+   "asof": "2026-10-24",
+   "filed": "2026-11-17",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 22872.0,
-   "lt_noncurrent_m": 19372.0,
-   "current_m": 10161.0,
-   "cash_m": 7218.0,
-   "net_debt_m": 15654.0,
+   "total_debt_m": 21375.0,
+   "lt_noncurrent_m": 19374.0,
+   "current_m": 10425.0,
+   "cash_m": 7778.0,
+   "net_debt_m": 13597.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": null,
-   "repaid_ytd_m": null,
+   "raised_ytd_m": 5186.0,
+   "repaid_ytd_m": 6013.0,
    "raised_fy_m": 13048.0,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-10-26",
-     20117.0
-    ],
     [
      "2025-01-25",
      20122.0
@@ -1923,6 +1926,10 @@
     [
      "2026-07-25",
      22872.0
+    ],
+    [
+     "2026-10-24",
+     21375.0
     ]
    ],
    "sector": "Technology",
@@ -1938,27 +1945,27 @@
     "family": "long-term debt",
     "asof": "2026-07-25"
    },
-   "shares_out": 3942586873,
+   "shares_out": 3942448184,
    "invest": {
-    "capex_ytd_m": 1410.0,
-    "ppe_net_m": 2760.0,
+    "capex_ytd_m": 502.0,
+    "ppe_net_m": 3091.0,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": 516.0
+    "acq_ytd_m": 113.0
    }
   },
   "PLTR": {
    "status": "no_xbrl_debt"
   },
   "MRK": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-07",
+   "asof": "2026-09-30",
+   "filed": "2026-11-04",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 51081.0,
-   "lt_noncurrent_m": 51081.0,
-   "current_m": 2825.0,
-   "cash_m": 6849.0,
-   "net_debt_m": 44232.0,
+   "total_debt_m": 49689.0,
+   "lt_noncurrent_m": 49689.0,
+   "current_m": 4088.0,
+   "cash_m": 9550.0,
+   "net_debt_m": 40139.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -1970,10 +1977,6 @@
    "raised_fy_m": null,
    "repaid_fy_m": 2503.0,
    "series": [
-    [
-     "2024-09-30",
-     34982.0
-    ],
     [
      "2024-12-31",
      36962.0
@@ -2001,6 +2004,10 @@
     [
      "2026-06-30",
      51081.0
+    ],
+    [
+     "2026-09-30",
+     49689.0
     ]
    ],
    "sector": "Healthcare",
@@ -2015,11 +2022,11 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 2467171638,
+   "shares_out": 2465245688,
    "invest": {
-    "capex_ytd_m": 1884.0,
-    "ppe_net_m": 25737.0,
-    "securities_m": 1514.0,
+    "capex_ytd_m": 2924.0,
+    "ppe_net_m": 25904.0,
+    "securities_m": 1703.0,
     "equity_inv_m": null,
     "acq_ytd_m": 8779.0
    }
@@ -2231,14 +2238,14 @@
    }
   },
   "CRM": {
-   "asof": "2026-07-31",
-   "filed": "2026-08-27",
+   "asof": "2026-10-31",
+   "filed": "2026-12-03",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 39288.0,
-   "lt_noncurrent_m": 39288.0,
+   "total_debt_m": 39295.0,
+   "lt_noncurrent_m": 39295.0,
    "current_m": 0.0,
-   "cash_m": 8310.0,
-   "net_debt_m": 30978.0,
+   "cash_m": 6624.0,
+   "net_debt_m": 32671.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": 324.0,
@@ -2250,10 +2257,6 @@
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-10-31",
-     8432.0
-    ],
     [
      "2025-01-31",
      8433.0
@@ -2281,6 +2284,10 @@
     [
      "2026-07-31",
      39288.0
+    ],
+    [
+     "2026-10-31",
+     39295.0
     ]
    ],
    "sector": "Technology",
@@ -2296,13 +2303,13 @@
     "family": "long-term debt",
     "asof": "2026-01-31"
    },
-   "shares_out": 823000000,
+   "shares_out": 796000000,
    "invest": {
-    "capex_ytd_m": 316.0,
+    "capex_ytd_m": 484.0,
     "ppe_net_m": null,
-    "securities_m": 3093.0,
+    "securities_m": 702.0,
     "equity_inv_m": null,
-    "acq_ytd_m": 1504.0
+    "acq_ytd_m": 6223.0
    }
   },
   "IBM": {
@@ -2520,7 +2527,7 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 459674889,
+   "shares_out": 457594174,
    "invest": {
     "capex_ytd_m": 2821.0,
     "ppe_net_m": 15140.0,
@@ -2533,29 +2540,25 @@
    "status": "no_xbrl_debt"
   },
   "MS": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-04",
+   "asof": "2026-09-30",
+   "filed": "2026-11-05",
    "basis": "LongTermDebt as reported",
-   "total_debt_m": 383156.0,
+   "total_debt_m": 378090.0,
    "lt_noncurrent_m": null,
    "current_m": null,
-   "cash_m": 160135.0,
-   "net_debt_m": 223021.0,
+   "cash_m": 138669.0,
+   "net_debt_m": 239421.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": 99444.0,
-   "repaid_ytd_m": 54037.0,
+   "raised_ytd_m": 138953.0,
+   "repaid_ytd_m": 87217.0,
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-09-30",
-     291223.0
-    ],
     [
      "2024-12-31",
      284307.0
@@ -2583,6 +2586,10 @@
     [
      "2026-06-30",
      383156.0
+    ],
+    [
+     "2026-09-30",
+     378090.0
     ]
    ],
    "sector": "Financials",
@@ -2598,7 +2605,7 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 1570566292,
+   "shares_out": 1563043865,
    "invest": {
     "capex_ytd_m": null,
     "ppe_net_m": null,
@@ -2608,29 +2615,25 @@
    }
   },
   "UNH": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-10",
+   "asof": "2026-09-30",
+   "filed": "2026-11-03",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 69501.0,
-   "lt_noncurrent_m": 69501.0,
-   "current_m": 3827.0,
-   "cash_m": 28585.0,
-   "net_debt_m": 40916.0,
-   "interest_ytd_m": 1917.0,
-   "interest_days": 180,
+   "total_debt_m": 68714.0,
+   "lt_noncurrent_m": 68714.0,
+   "current_m": 5617.0,
+   "cash_m": 25845.0,
+   "net_debt_m": 42869.0,
+   "interest_ytd_m": 2880.0,
+   "interest_days": 272,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 5.41,
+   "eff_rate_pct": 5.48,
    "eff_basis": "ytd",
    "raised_ytd_m": 0.0,
-   "repaid_ytd_m": 2500.0,
+   "repaid_ytd_m": 3650.0,
    "raised_fy_m": 2969.0,
    "repaid_fy_m": 3050.0,
    "series": [
-    [
-     "2024-09-30",
-     74101.0
-    ],
     [
      "2024-12-31",
      72359.0
@@ -2658,6 +2661,10 @@
     [
      "2026-06-30",
      69501.0
+    ],
+    [
+     "2026-09-30",
+     68714.0
     ]
    ],
    "sector": "Healthcare",
@@ -2673,39 +2680,35 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 897594847,
+   "shares_out": 896022611,
    "invest": {
-    "capex_ytd_m": 1562.0,
-    "ppe_net_m": 10762.0,
-    "securities_m": 50285.0,
+    "capex_ytd_m": 2421.0,
+    "ppe_net_m": 10950.0,
+    "securities_m": 50288.0,
     "equity_inv_m": 4000.0,
-    "acq_ytd_m": 98.0
+    "acq_ytd_m": 1538.0
    }
   },
   "MCD": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-07",
+   "asof": "2026-09-30",
+   "filed": "2026-11-06",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 39863.0,
-   "lt_noncurrent_m": 39863.0,
+   "total_debt_m": 39820.0,
+   "lt_noncurrent_m": 39820.0,
    "current_m": 0.0,
-   "cash_m": 822.0,
-   "net_debt_m": 39041.0,
-   "interest_ytd_m": 809.0,
-   "interest_days": 180,
+   "cash_m": 1193.0,
+   "net_debt_m": 38627.0,
+   "interest_ytd_m": 1217.0,
+   "interest_days": 272,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 4.13,
+   "eff_rate_pct": 4.17,
    "eff_basis": "ytd",
    "raised_ytd_m": 1159.0,
-   "repaid_ytd_m": 581.0,
+   "repaid_ytd_m": 726.0,
    "raised_fy_m": 4724.0,
    "repaid_fy_m": 4802.0,
    "series": [
-    [
-     "2024-09-30",
-     39586.0
-    ],
     [
      "2024-12-31",
      38424.0
@@ -2733,6 +2736,10 @@
     [
      "2026-06-30",
      39863.0
+    ],
+    [
+     "2026-09-30",
+     39820.0
     ]
    ],
    "sector": "Consumer Discretionary",
@@ -2748,43 +2755,35 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 707641531,
+   "shares_out": 705784744,
    "invest": {
-    "capex_ytd_m": 1516.0,
-    "ppe_net_m": 28479.0,
+    "capex_ytd_m": 2401.0,
+    "ppe_net_m": 28803.0,
     "securities_m": null,
     "equity_inv_m": null,
     "acq_ytd_m": null
    }
   },
   "ABT": {
-   "asof": "2026-03-31",
-   "filed": "2026-04-29",
+   "asof": "2026-09-30",
+   "filed": "2026-11-04",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 34047.0,
-   "lt_noncurrent_m": 29638.0,
-   "current_m": 4409.0,
-   "cash_m": 6803.0,
-   "net_debt_m": 27244.0,
+   "total_debt_m": 31159.0,
+   "lt_noncurrent_m": 29451.0,
+   "current_m": 1708.0,
+   "cash_m": 4052.0,
+   "net_debt_m": 27107.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": null,
-   "repaid_ytd_m": null,
+   "raised_ytd_m": 19829.0,
+   "repaid_ytd_m": 4154.0,
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-06-30",
-     14754.0
-    ],
-    [
-     "2024-09-30",
-     14979.0
-    ],
     [
      "2024-12-31",
      14125.0
@@ -2808,6 +2807,14 @@
     [
      "2026-03-31",
      34047.0
+    ],
+    [
+     "2026-06-30",
+     32608.0
+    ],
+    [
+     "2026-09-30",
+     31159.0
     ]
    ],
    "sector": "Healthcare",
@@ -2823,12 +2830,12 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 1741812429,
+   "shares_out": 1731941601,
    "invest": {
-    "capex_ytd_m": 399.0,
-    "ppe_net_m": 12377.0,
+    "capex_ytd_m": 1409.0,
+    "ppe_net_m": 12880.0,
     "securities_m": null,
-    "equity_inv_m": 151.0,
+    "equity_inv_m": 173.0,
     "acq_ytd_m": null
    }
   },
@@ -2982,29 +2989,25 @@
    }
   },
   "AMGN": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-05",
+   "asof": "2026-09-30",
+   "filed": "2026-11-04",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 57304.0,
-   "lt_noncurrent_m": 51859.0,
-   "current_m": 5445.0,
-   "cash_m": 13989.0,
-   "net_debt_m": 43315.0,
-   "interest_ytd_m": 1330.0,
-   "interest_days": 180,
+   "total_debt_m": 54007.0,
+   "lt_noncurrent_m": 51609.0,
+   "current_m": 2398.0,
+   "cash_m": 13190.0,
+   "net_debt_m": 40817.0,
+   "interest_ytd_m": 1983.0,
+   "interest_days": 272,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 4.58,
+   "eff_rate_pct": 4.66,
    "eff_basis": "ytd",
    "raised_ytd_m": 3964.0,
-   "repaid_ytd_m": 833.0,
+   "repaid_ytd_m": 3883.0,
    "raised_fy_m": 0.0,
    "repaid_fy_m": 5000.0,
    "series": [
-    [
-     "2024-09-30",
-     60398.0
-    ],
     [
      "2024-12-31",
      60099.0
@@ -3032,6 +3035,10 @@
     [
      "2026-06-30",
      57304.0
+    ],
+    [
+     "2026-09-30",
+     54007.0
     ]
    ],
    "sector": "Healthcare",
@@ -3047,11 +3054,11 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 540632005,
+   "shares_out": 540911490,
    "invest": {
-    "capex_ytd_m": 1225.0,
-    "ppe_net_m": 8547.0,
-    "securities_m": 13415.0,
+    "capex_ytd_m": 1812.0,
+    "ppe_net_m": 8884.0,
+    "securities_m": 12621.0,
     "equity_inv_m": null,
     "acq_ytd_m": null
    }
@@ -3128,29 +3135,25 @@
    }
   },
   "DIS": {
-   "asof": "2026-06-27",
-   "filed": "2026-08-05",
+   "asof": "2026-10-03",
+   "filed": "2026-11-17",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 46041.0,
-   "lt_noncurrent_m": 37414.0,
-   "current_m": 8627.0,
-   "cash_m": 5185.0,
-   "net_debt_m": 40856.0,
-   "interest_ytd_m": 1379.0,
-   "interest_days": 272,
-   "interest_fy_m": null,
-   "interest_fy_end": null,
-   "eff_rate_pct": 4.03,
-   "eff_basis": "ytd",
-   "raised_ytd_m": 5046.0,
-   "repaid_ytd_m": 3625.0,
-   "raised_fy_m": 1057.0,
-   "repaid_fy_m": 3735.0,
+   "total_debt_m": 44473.0,
+   "lt_noncurrent_m": 37142.0,
+   "current_m": 7331.0,
+   "cash_m": 6679.0,
+   "net_debt_m": 37794.0,
+   "interest_ytd_m": null,
+   "interest_days": null,
+   "interest_fy_m": -1906.0,
+   "interest_fy_end": "2026-10-03",
+   "eff_rate_pct": -4.29,
+   "eff_basis": "fy",
+   "raised_ytd_m": null,
+   "repaid_ytd_m": null,
+   "raised_fy_m": 5075.0,
+   "repaid_fy_m": 4861.0,
    "series": [
-    [
-     "2024-09-28",
-     45815.0
-    ],
     [
      "2024-12-28",
      45308.0
@@ -3178,27 +3181,31 @@
     [
      "2026-06-27",
      46041.0
+    ],
+    [
+     "2026-10-03",
+     44473.0
     ]
    ],
    "sector": "Communication Services",
    "maturity": {
     "buckets": {
-     "next12": 6751.0,
-     "y2": 2985.0,
-     "y3": 1750.0,
-     "y4": 2391.0,
-     "y5": 1502.0,
-     "after5": 25872.0
+     "next12": 7399.0,
+     "y2": 1775.0,
+     "y3": 4067.0,
+     "y4": 1486.0,
+     "y5": 4258.0,
+     "after5": 25124.0
     },
     "family": "long-term debt",
-    "asof": "2025-09-27"
+    "asof": "2026-10-03"
    },
-   "shares_out": 1726686902,
+   "shares_out": 1708029668,
    "invest": {
-    "capex_ytd_m": 6780.0,
-    "ppe_net_m": 44744.0,
+    "capex_ytd_m": 8698.0,
+    "ppe_net_m": 45710.0,
     "securities_m": null,
-    "equity_inv_m": null,
+    "equity_inv_m": 3815.0,
     "acq_ytd_m": null
    }
   },
@@ -3278,14 +3285,14 @@
    }
   },
   "QCOM": {
-   "asof": "2025-09-28",
-   "filed": "2025-11-05",
+   "asof": "2026-09-27",
+   "filed": "2026-11-04",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 14811.0,
-   "lt_noncurrent_m": 14811.0,
-   "current_m": 0.0,
-   "cash_m": 5520.0,
-   "net_debt_m": 9291.0,
+   "total_debt_m": 14613.0,
+   "lt_noncurrent_m": 12620.0,
+   "current_m": 2492.0,
+   "cash_m": 4636.0,
+   "net_debt_m": 9977.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -3294,13 +3301,9 @@
    "eff_basis": null,
    "raised_ytd_m": null,
    "repaid_ytd_m": null,
-   "raised_fy_m": 1487.0,
+   "raised_fy_m": 0.0,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2020-09-27",
-     15226.0
-    ],
     [
      "2021-09-26",
      15245.0
@@ -3328,27 +3331,31 @@
     [
      "2025-09-28",
      14811.0
+    ],
+    [
+     "2026-09-27",
+     14613.0
     ]
    ],
    "sector": "Technology",
    "maturity": {
     "buckets": {
-     "next12": 0.0,
-     "y2": 2000.0,
-     "y3": 962.0,
-     "y4": 0.0,
-     "y5": 1700.0,
+     "next12": 2000.0,
+     "y2": 962.0,
+     "y3": 0.0,
+     "y4": 1700.0,
+     "y5": 0.0,
      "after5": 10445.0
     },
     "family": "long-term debt",
-    "asof": "2025-09-28"
+    "asof": "2026-09-27"
    },
-   "shares_out": 1050000000,
+   "shares_out": 1070000000,
    "invest": {
-    "capex_ytd_m": 1192.0,
-    "ppe_net_m": 4690.0,
-    "securities_m": 4635.0,
-    "equity_inv_m": 163.0,
+    "capex_ytd_m": 2494.0,
+    "ppe_net_m": 6104.0,
+    "securities_m": 3045.0,
+    "equity_inv_m": 408.0,
     "acq_ytd_m": null
    }
   },
@@ -3417,14 +3424,14 @@
    }
   },
   "BLK": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-06",
+   "asof": "2026-09-30",
+   "filed": "2026-11-04",
    "basis": "LongTermDebt as reported",
-   "total_debt_m": 12744.0,
+   "total_debt_m": 12740.0,
    "lt_noncurrent_m": null,
    "current_m": null,
-   "cash_m": 10492.0,
-   "net_debt_m": 2252.0,
+   "cash_m": 12877.0,
+   "net_debt_m": -137.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -3436,10 +3443,6 @@
    "raised_fy_m": 1080.0,
    "repaid_fy_m": 796.0,
    "series": [
-    [
-     "2024-09-30",
-     12370.0
-    ],
     [
      "2024-12-31",
      12314.0
@@ -3467,28 +3470,32 @@
     [
      "2026-06-30",
      12744.0
+    ],
+    [
+     "2026-09-30",
+     12740.0
     ]
    ],
    "sector": "Financials",
    "maturity": null,
    "shares_out": 154926181,
    "invest": {
-    "capex_ytd_m": 215.0,
-    "ppe_net_m": 1305.0,
+    "capex_ytd_m": 316.0,
+    "ppe_net_m": 1306.0,
     "securities_m": null,
     "equity_inv_m": null,
     "acq_ytd_m": 15.0
    }
   },
   "SCHW": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-07",
+   "asof": "2026-09-30",
+   "filed": "2026-11-06",
    "basis": "Total debt carrying amount as reported",
-   "total_debt_m": 22965.0,
+   "total_debt_m": 24565.0,
    "lt_noncurrent_m": null,
    "current_m": null,
-   "cash_m": 40580.0,
-   "net_debt_m": -17615.0,
+   "cash_m": 36657.0,
+   "net_debt_m": -12092.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -3500,10 +3507,6 @@
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-09-30",
-     22480.0
-    ],
     [
      "2024-12-31",
      22474.0
@@ -3531,6 +3534,10 @@
     [
      "2026-06-30",
      22965.0
+    ],
+    [
+     "2026-09-30",
+     24565.0
     ]
    ],
    "sector": "Financials",
@@ -3546,9 +3553,9 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 1729335714,
+   "shares_out": 1726007705,
    "invest": {
-    "capex_ytd_m": 325.0,
+    "capex_ytd_m": 639.0,
     "ppe_net_m": null,
     "securities_m": null,
     "equity_inv_m": null,
@@ -3631,14 +3638,14 @@
    }
   },
   "AMAT": {
-   "asof": "2026-07-26",
-   "filed": "2026-08-20",
+   "asof": "2026-10-25",
+   "filed": "2026-12-11",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 7743.0,
-   "lt_noncurrent_m": 5245.0,
-   "current_m": 2498.0,
-   "cash_m": 7037.0,
-   "net_debt_m": 706.0,
+   "total_debt_m": 7732.0,
+   "lt_noncurrent_m": 5233.0,
+   "current_m": 2499.0,
+   "cash_m": 7239.0,
+   "net_debt_m": 493.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -3647,13 +3654,9 @@
    "eff_basis": null,
    "raised_ytd_m": null,
    "repaid_ytd_m": null,
-   "raised_fy_m": 991.0,
-   "repaid_fy_m": 700.0,
+   "raised_fy_m": 0.0,
+   "repaid_fy_m": 0.0,
    "series": [
-    [
-     "2024-10-27",
-     6959.0
-    ],
     [
      "2025-01-26",
      6960.0
@@ -3681,17 +3684,21 @@
     [
      "2026-07-26",
      7743.0
+    ],
+    [
+     "2026-10-25",
+     7732.0
     ]
    ],
    "sector": "Technology",
    "maturity": null,
-   "shares_out": 793597443,
+   "shares_out": 787127571,
    "invest": {
-    "capex_ytd_m": 1988.0,
-    "ppe_net_m": 5606.0,
+    "capex_ytd_m": 2672.0,
+    "ppe_net_m": 5854.0,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": 262.0
+    "acq_ytd_m": 258.0
    }
   },
   "KLAC": {
@@ -3762,14 +3769,14 @@
    "status": "no_xbrl_debt"
   },
   "CRWD": {
-   "asof": "2026-07-31",
-   "filed": "2026-08-27",
+   "asof": "2026-10-31",
+   "filed": "2026-11-23",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 746.2,
-   "lt_noncurrent_m": 746.2,
+   "total_debt_m": 746.6,
+   "lt_noncurrent_m": 746.6,
    "current_m": 0.0,
-   "cash_m": 5013.8,
-   "net_debt_m": -4267.6,
+   "cash_m": 5366.7,
+   "net_debt_m": -4620.1,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -3781,10 +3788,6 @@
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-10-31",
-     743.6
-    ],
     [
      "2025-01-31",
      744.0
@@ -3812,43 +3815,43 @@
     [
      "2026-07-31",
      746.2
+    ],
+    [
+     "2026-10-31",
+     746.6
     ]
    ],
    "sector": "Technology",
    "maturity": null,
-   "shares_out": 1023934842,
+   "shares_out": 1030596521,
    "invest": {
-    "capex_ytd_m": 222.0,
-    "ppe_net_m": 1174.9,
+    "capex_ytd_m": 384.8,
+    "ppe_net_m": 1243.6,
     "securities_m": null,
-    "equity_inv_m": 69.3,
+    "equity_inv_m": 68.4,
     "acq_ytd_m": 881.4
    }
   },
   "ADI": {
-   "asof": "2026-08-01",
-   "filed": "2026-08-19",
+   "asof": "2026-10-31",
+   "filed": "2026-11-24",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 8116.5,
-   "lt_noncurrent_m": 6771.6,
-   "current_m": 1344.9,
-   "cash_m": 2165.9,
-   "net_debt_m": 5950.6,
+   "total_debt_m": 12767.5,
+   "lt_noncurrent_m": 9743.9,
+   "current_m": 3023.6,
+   "cash_m": 4898.5,
+   "net_debt_m": 7869.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": 0.0,
-   "repaid_ytd_m": 0.0,
+   "raised_ytd_m": null,
+   "repaid_ytd_m": null,
    "raised_fy_m": null,
-   "repaid_fy_m": 400.0,
+   "repaid_fy_m": 0.0,
    "series": [
-    [
-     "2024-11-02",
-     7981.7
-    ],
     [
      "2025-02-01",
      7018.4
@@ -3876,15 +3879,19 @@
     [
      "2026-08-01",
      8116.5
+    ],
+    [
+     "2026-10-31",
+     12767.5
     ]
    ],
    "sector": "Technology",
    "maturity": null,
-   "shares_out": 484565465,
+   "shares_out": 482676413,
    "invest": {
-    "capex_ytd_m": 392.7,
-    "ppe_net_m": 3352.0,
-    "securities_m": null,
+    "capex_ytd_m": 732.9,
+    "ppe_net_m": 3537.5,
+    "securities_m": 3001.8,
     "equity_inv_m": null,
     "acq_ytd_m": 1536.0
    }
@@ -3957,17 +3964,54 @@
    }
   },
   "VRTX": {
-   "status": "no_xbrl_debt"
+   "asof": "2026-09-30",
+   "filed": "2026-11-03",
+   "basis": "LT noncurrent + current portion + ST borrowings",
+   "total_debt_m": 4496.6,
+   "lt_noncurrent_m": 3497.0,
+   "current_m": 999.6,
+   "cash_m": 4979.3,
+   "net_debt_m": -482.7,
+   "interest_ytd_m": null,
+   "interest_days": null,
+   "interest_fy_m": null,
+   "interest_fy_end": null,
+   "eff_rate_pct": null,
+   "eff_basis": null,
+   "raised_ytd_m": null,
+   "repaid_ytd_m": null,
+   "raised_fy_m": null,
+   "repaid_fy_m": null,
+   "series": [
+    [
+     "2025-12-31",
+     0.0
+    ],
+    [
+     "2026-09-30",
+     4496.6
+    ]
+   ],
+   "sector": "Healthcare",
+   "maturity": null,
+   "shares_out": 253537674,
+   "invest": {
+    "capex_ytd_m": 342.9,
+    "ppe_net_m": null,
+    "securities_m": 4841.9,
+    "equity_inv_m": null,
+    "acq_ytd_m": 9063.0
+   }
   },
   "BKNG": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-04",
+   "asof": "2026-09-30",
+   "filed": "2026-11-03",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 20180.0,
-   "lt_noncurrent_m": 18180.0,
-   "current_m": 2000.0,
-   "cash_m": 17214.0,
-   "net_debt_m": 2966.0,
+   "total_debt_m": 20061.0,
+   "lt_noncurrent_m": 18074.0,
+   "current_m": 1987.0,
+   "cash_m": 15814.0,
+   "net_debt_m": 4247.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -3979,10 +4023,6 @@
    "raised_fy_m": 3681.0,
    "repaid_fy_m": 4970.0,
    "series": [
-    [
-     "2024-09-30",
-     16212.0
-    ],
     [
      "2024-12-31",
      16598.0
@@ -4010,43 +4050,43 @@
     [
      "2026-06-30",
      20180.0
+    ],
+    [
+     "2026-09-30",
+     20061.0
     ]
    ],
    "sector": "Consumer Discretionary",
    "maturity": null,
-   "shares_out": 751380500,
+   "shares_out": 743701257,
    "invest": {
-    "capex_ytd_m": 183.0,
-    "ppe_net_m": 767.0,
+    "capex_ytd_m": 251.0,
+    "ppe_net_m": 748.0,
     "securities_m": null,
     "equity_inv_m": null,
     "acq_ytd_m": null
    }
   },
   "SBUX": {
-   "asof": "2026-06-28",
-   "filed": "2026-07-29",
+   "asof": "2026-09-27",
+   "filed": "2026-11-12",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 13278.6,
-   "lt_noncurrent_m": 11780.2,
-   "current_m": 1498.4,
+   "total_debt_m": 13276.9,
+   "lt_noncurrent_m": 11777.9,
+   "current_m": 1499.0,
    "cash_m": null,
    "net_debt_m": null,
-   "interest_ytd_m": 410.6,
-   "interest_days": 272,
+   "interest_ytd_m": null,
+   "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 3.82,
-   "eff_basis": "ytd",
-   "raised_ytd_m": 0.0,
-   "repaid_ytd_m": 2815.9,
-   "raised_fy_m": 1748.5,
-   "repaid_fy_m": 1250.0,
+   "eff_rate_pct": null,
+   "eff_basis": null,
+   "raised_ytd_m": null,
+   "repaid_ytd_m": null,
+   "raised_fy_m": 0.0,
+   "repaid_fy_m": 2815.9,
    "series": [
-    [
-     "2024-09-29",
-     15568.4
-    ],
     [
      "2024-12-29",
      15561.4
@@ -4074,27 +4114,31 @@
     [
      "2026-06-28",
      13278.6
+    ],
+    [
+     "2026-09-27",
+     13276.9
     ]
    ],
    "sector": "Consumer Discretionary",
    "maturity": {
     "buckets": {
-     "next12": 0.0,
-     "y2": 1500.0,
-     "y3": 1076.5,
-     "y4": 1750.0,
-     "y5": 928.2,
-     "after5": 8129.4
+     "next12": 1500.0,
+     "y2": 1076.5,
+     "y3": 1750.0,
+     "y4": 928.2,
+     "y5": 1750.0,
+     "after5": 6379.4
     },
     "family": "long-term debt",
-    "asof": "2026-06-28"
+    "asof": "2026-09-27"
    },
-   "shares_out": 1140000000,
+   "shares_out": 1140100000,
    "invest": {
-    "capex_ytd_m": 887.8,
-    "ppe_net_m": 6991.8,
+    "capex_ytd_m": 1263.6,
+    "ppe_net_m": 6944.1,
     "securities_m": null,
-    "equity_inv_m": null,
+    "equity_inv_m": 1761.3,
     "acq_ytd_m": 0.0
    }
   },
@@ -4376,29 +4420,25 @@
    }
   },
   "UPS": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-05",
+   "asof": "2026-09-30",
+   "filed": "2026-11-04",
    "basis": "LT debt & finance leases (noncurrent as reported)",
-   "total_debt_m": 23850.0,
-   "lt_noncurrent_m": 23850.0,
+   "total_debt_m": 25121.0,
+   "lt_noncurrent_m": 25121.0,
    "current_m": null,
-   "cash_m": 4653.0,
-   "net_debt_m": 19197.0,
+   "cash_m": 6837.0,
+   "net_debt_m": 18284.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": 0.0,
-   "repaid_ytd_m": 85.0,
+   "raised_ytd_m": 870.0,
+   "repaid_ytd_m": 133.0,
    "raised_fy_m": 4153.0,
    "repaid_fy_m": 2069.0,
    "series": [
-    [
-     "2024-09-30",
-     20324.0
-    ],
     [
      "2024-12-31",
      19446.0
@@ -4426,6 +4466,10 @@
     [
      "2026-06-30",
      23850.0
+    ],
+    [
+     "2026-09-30",
+     25121.0
     ]
    ],
    "sector": "Industrials",
@@ -4443,11 +4487,11 @@
    },
    "shares_out": 713924267,
    "invest": {
-    "capex_ytd_m": 1724.0,
+    "capex_ytd_m": 2221.0,
     "ppe_net_m": null,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": 0.0
+    "acq_ytd_m": 11.0
    }
   },
   "HON": {
@@ -4730,7 +4774,7 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 581371770,
+   "shares_out": 579362175,
    "invest": {
     "capex_ytd_m": 348.0,
     "ppe_net_m": 783.0,
@@ -4868,7 +4912,7 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 388400000,
+   "shares_out": 388500000,
    "invest": {
     "capex_ytd_m": 919.0,
     "ppe_net_m": 4316.0,
@@ -4953,14 +4997,14 @@
    }
   },
   "TMO": {
-   "asof": "2026-06-27",
-   "filed": "2026-07-31",
+   "asof": "2026-09-26",
+   "filed": "2026-10-30",
    "basis": "Total debt carrying amount as reported",
-   "total_debt_m": 42592.0,
+   "total_debt_m": 41405.0,
    "lt_noncurrent_m": null,
-   "current_m": 3368.0,
-   "cash_m": 4064.0,
-   "net_debt_m": 38528.0,
+   "current_m": 2262.0,
+   "cash_m": 5461.0,
+   "net_debt_m": 35944.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -4968,14 +5012,10 @@
    "eff_rate_pct": null,
    "eff_basis": null,
    "raised_ytd_m": 5238.0,
-   "repaid_ytd_m": 1412.0,
+   "repaid_ytd_m": 2519.0,
    "raised_fy_m": 7759.0,
    "repaid_fy_m": 2412.0,
    "series": [
-    [
-     "2024-09-28",
-     35390.0
-    ],
     [
      "2024-12-31",
      31332.0
@@ -5003,6 +5043,10 @@
     [
      "2026-06-27",
      42592.0
+    ],
+    [
+     "2026-09-26",
+     41405.0
     ]
    ],
    "sector": "Healthcare",
@@ -5018,13 +5062,13 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 369747286,
+   "shares_out": 370515868,
    "invest": {
-    "capex_ytd_m": 826.0,
-    "ppe_net_m": 10755.0,
+    "capex_ytd_m": 1263.0,
+    "ppe_net_m": 10577.0,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": 8872.0
+    "acq_ytd_m": 8877.0
    }
   },
   "ACN": {
@@ -5247,14 +5291,14 @@
    "status": "no_xbrl_debt"
   },
   "APP": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-05",
+   "asof": "2026-09-30",
+   "filed": "2026-11-04",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 3515.1,
-   "lt_noncurrent_m": 3515.1,
+   "total_debt_m": 3516.1,
+   "lt_noncurrent_m": 3516.1,
    "current_m": 0.0,
-   "cash_m": 3053.3,
-   "net_debt_m": 461.8,
+   "cash_m": 3173.7,
+   "net_debt_m": 342.4,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": 200.6,
@@ -5266,10 +5310,6 @@
    "raised_fy_m": null,
    "repaid_fy_m": 200.0,
    "series": [
-    [
-     "2024-09-30",
-     3510.0
-    ],
     [
      "2024-12-31",
      3509.0
@@ -5297,6 +5337,10 @@
     [
      "2026-06-30",
      3515.1
+    ],
+    [
+     "2026-09-30",
+     3516.1
     ]
    ],
    "sector": "Communication Services",
@@ -5306,34 +5350,30 @@
     "capex_ytd_m": null,
     "ppe_net_m": null,
     "securities_m": null,
-    "equity_inv_m": 290.0,
+    "equity_inv_m": 298.3,
     "acq_ytd_m": null
    }
   },
   "UBER": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-05",
+   "asof": "2026-09-30",
+   "filed": "2026-11-04",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 12723.0,
-   "lt_noncurrent_m": 10726.0,
-   "current_m": 1997.0,
-   "cash_m": 4870.0,
-   "net_debt_m": 7853.0,
+   "total_debt_m": 15664.0,
+   "lt_noncurrent_m": 15664.0,
+   "current_m": 0.0,
+   "cash_m": 9558.0,
+   "net_debt_m": 6106.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
    "eff_rate_pct": null,
    "eff_basis": null,
-   "raised_ytd_m": 3997.0,
-   "repaid_ytd_m": 2000.0,
+   "raised_ytd_m": 9136.0,
+   "repaid_ytd_m": 4000.0,
    "raised_fy_m": 3359.0,
    "repaid_fy_m": 2350.0,
    "series": [
-    [
-     "2024-09-30",
-     11486.0
-    ],
     [
      "2024-12-31",
      9497.0
@@ -5361,6 +5401,10 @@
     [
      "2026-06-30",
      12723.0
+    ],
+    [
+     "2026-09-30",
+     15664.0
     ]
    ],
    "sector": "Industrials",
@@ -5376,13 +5420,13 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 2042560121,
+   "shares_out": 2041898070,
    "invest": {
-    "capex_ytd_m": 135.0,
+    "capex_ytd_m": 239.0,
     "ppe_net_m": null,
-    "securities_m": 521.0,
-    "equity_inv_m": 3773.0,
-    "acq_ytd_m": 653.0
+    "securities_m": 510.0,
+    "equity_inv_m": 3498.0,
+    "acq_ytd_m": 1555.0
    }
   },
   "NOW": {
@@ -5430,29 +5474,25 @@
    }
   },
   "INTU": {
-   "asof": "2026-07-31",
-   "filed": "2026-09-09",
+   "asof": "2026-10-31",
+   "filed": "2026-11-19",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 7669.0,
-   "lt_noncurrent_m": 6420.0,
-   "current_m": 1249.0,
-   "cash_m": 4705.0,
-   "net_debt_m": 2964.0,
-   "interest_ytd_m": null,
-   "interest_days": null,
-   "interest_fy_m": 256.0,
-   "interest_fy_end": "2026-07-31",
-   "eff_rate_pct": 3.34,
-   "eff_basis": "fy",
+   "total_debt_m": 6922.0,
+   "lt_noncurrent_m": 6422.0,
+   "current_m": 500.0,
+   "cash_m": 4042.0,
+   "net_debt_m": 2880.0,
+   "interest_ytd_m": 72.0,
+   "interest_days": 91,
+   "interest_fy_m": null,
+   "interest_fy_end": null,
+   "eff_rate_pct": 4.38,
+   "eff_basis": "ytd",
    "raised_ytd_m": null,
-   "repaid_ytd_m": null,
+   "repaid_ytd_m": 750.0,
    "raised_fy_m": null,
    "repaid_fy_m": 0.0,
    "series": [
-    [
-     "2024-10-31",
-     6124.0
-    ],
     [
      "2025-01-31",
      6260.0
@@ -5480,6 +5520,10 @@
     [
      "2026-07-31",
      7669.0
+    ],
+    [
+     "2026-10-31",
+     6922.0
     ]
    ],
    "sector": "Technology",
@@ -5495,39 +5539,35 @@
     "family": "long-term debt",
     "asof": "2026-07-31"
    },
-   "shares_out": 267236000,
+   "shares_out": 264015000,
    "invest": {
-    "capex_ytd_m": 175.0,
-    "ppe_net_m": 1023.0,
+    "capex_ytd_m": 75.0,
+    "ppe_net_m": 1054.0,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": 0.0
+    "acq_ytd_m": 126.0
    }
   },
   "ADP": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-05",
+   "asof": "2026-09-30",
+   "filed": "2026-10-30",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 4964.1,
-   "lt_noncurrent_m": 4964.1,
-   "current_m": 1.0,
-   "cash_m": 4230.1,
-   "net_debt_m": 734.0,
-   "interest_ytd_m": null,
-   "interest_days": null,
-   "interest_fy_m": 459.3,
-   "interest_fy_end": "2026-06-30",
-   "eff_rate_pct": 9.25,
-   "eff_basis": "fy",
+   "total_debt_m": 4965.3,
+   "lt_noncurrent_m": 4965.3,
+   "current_m": 14.8,
+   "cash_m": 3277.0,
+   "net_debt_m": 1688.3,
+   "interest_ytd_m": 148.1,
+   "interest_days": 91,
+   "interest_fy_m": null,
+   "interest_fy_end": null,
+   "eff_rate_pct": 14.95,
+   "eff_basis": "ytd",
    "raised_ytd_m": null,
-   "repaid_ytd_m": null,
+   "repaid_ytd_m": 0.3,
    "raised_fy_m": 985.7,
    "repaid_fy_m": 1.1,
    "series": [
-    [
-     "2024-09-30",
-     2981.4
-    ],
     [
      "2024-12-31",
      2982.0
@@ -5555,43 +5595,43 @@
     [
      "2026-06-30",
      4964.1
+    ],
+    [
+     "2026-09-30",
+     4965.3
     ]
    ],
    "sector": "Technology",
    "maturity": null,
-   "shares_out": 397262737,
+   "shares_out": 394759432,
    "invest": {
     "capex_ytd_m": null,
-    "ppe_net_m": 641.3,
-    "securities_m": 138.6,
+    "ppe_net_m": 644.3,
+    "securities_m": 245.2,
     "equity_inv_m": null,
-    "acq_ytd_m": 22.8
+    "acq_ytd_m": null
    }
   },
   "COP": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-06",
+   "asof": "2026-09-30",
+   "filed": "2026-11-05",
    "basis": "LT debt & finance leases incl. current maturities",
    "total_debt_m": 23300.0,
    "lt_noncurrent_m": null,
    "current_m": null,
-   "cash_m": 6574.0,
-   "net_debt_m": 16726.0,
+   "cash_m": 7765.0,
+   "net_debt_m": 15535.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": 1176.0,
    "interest_fy_end": "2025-12-31",
    "eff_rate_pct": 5.03,
    "eff_basis": "fy",
-   "raised_ytd_m": null,
-   "repaid_ytd_m": 175.0,
+   "raised_ytd_m": 600.0,
+   "repaid_ytd_m": 822.0,
    "raised_fy_m": 0.0,
    "repaid_fy_m": 913.0,
    "series": [
-    [
-     "2024-09-30",
-     18300.0
-    ],
     [
      "2024-12-31",
      24324.0
@@ -5619,6 +5659,10 @@
     [
      "2026-06-30",
      23300.0
+    ],
+    [
+     "2026-09-30",
+     23300.0
     ]
    ],
    "sector": "Energy",
@@ -5633,11 +5677,11 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 1201337479,
+   "shares_out": 1182335057,
    "invest": {
     "capex_ytd_m": null,
     "ppe_net_m": null,
-    "securities_m": 1613.0,
+    "securities_m": 1597.0,
     "equity_inv_m": null,
     "acq_ytd_m": null
    }
@@ -5865,29 +5909,25 @@
    }
   },
   "PFE": {
-   "asof": "2026-06-28",
-   "filed": "2026-08-04",
+   "asof": "2026-09-27",
+   "filed": "2026-11-03",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 63100.0,
-   "lt_noncurrent_m": 60495.0,
-   "current_m": 2699.0,
-   "cash_m": 976.0,
-   "net_debt_m": 62124.0,
-   "interest_ytd_m": 1336.0,
-   "interest_days": 178,
+   "total_debt_m": 62601.0,
+   "lt_noncurrent_m": 59997.0,
+   "current_m": 2674.0,
+   "cash_m": 1824.0,
+   "net_debt_m": 60777.0,
+   "interest_ytd_m": 1998.0,
+   "interest_days": 269,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 4.39,
+   "eff_rate_pct": 4.38,
    "eff_basis": "ytd",
    "raised_ytd_m": 0.0,
    "repaid_ytd_m": 1250.0,
    "raised_fy_m": 9678.0,
    "repaid_fy_m": 6757.0,
    "series": [
-    [
-     "2024-09-29",
-     61748.0
-    ],
     [
      "2024-12-31",
      61152.0
@@ -5915,16 +5955,20 @@
     [
      "2026-06-28",
      63100.0
+    ],
+    [
+     "2026-09-27",
+     62601.0
     ]
    ],
    "sector": "Healthcare",
    "maturity": null,
-   "shares_out": 5699673589,
+   "shares_out": 5699853733,
    "invest": {
-    "capex_ytd_m": 969.0,
-    "ppe_net_m": 19029.0,
+    "capex_ytd_m": 1542.0,
+    "ppe_net_m": 19048.0,
     "securities_m": null,
-    "equity_inv_m": 241.0,
+    "equity_inv_m": 262.0,
     "acq_ytd_m": null
    }
   },
@@ -6068,7 +6112,7 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 1278970369,
+   "shares_out": 1279474188,
    "invest": {
     "capex_ytd_m": 2832.0,
     "ppe_net_m": null,
@@ -6078,29 +6122,25 @@
    }
   },
   "CI": {
-   "asof": "2026-06-30",
-   "filed": "2026-07-30",
+   "asof": "2026-09-30",
+   "filed": "2026-11-05",
    "basis": "LT debt & finance leases (noncurrent as reported)",
-   "total_debt_m": 29086.0,
-   "lt_noncurrent_m": 29086.0,
+   "total_debt_m": 28849.0,
+   "lt_noncurrent_m": 28849.0,
    "current_m": null,
-   "cash_m": 6298.0,
-   "net_debt_m": 22788.0,
-   "interest_ytd_m": 716.0,
-   "interest_days": 180,
+   "cash_m": 6186.0,
+   "net_debt_m": 22663.0,
+   "interest_ytd_m": 1100.0,
+   "interest_days": 272,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 4.9,
+   "eff_rate_pct": 5.11,
    "eff_basis": "ytd",
-   "raised_ytd_m": null,
-   "repaid_ytd_m": 550.0,
+   "raised_ytd_m": 0.0,
+   "repaid_ytd_m": 590.0,
    "raised_fy_m": 4458.0,
    "repaid_fy_m": 4197.0,
    "series": [
-    [
-     "2024-09-30",
-     30230.0
-    ],
     [
      "2024-12-31",
      28937.0
@@ -6128,6 +6168,10 @@
     [
      "2026-06-30",
      29086.0
+    ],
+    [
+     "2026-09-30",
+     28849.0
     ]
    ],
    "sector": "Healthcare",
@@ -6143,25 +6187,25 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 264240486,
+   "shares_out": 263502561,
    "invest": {
     "capex_ytd_m": null,
     "ppe_net_m": null,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": null
+    "acq_ytd_m": 0.0
    }
   },
   "ANET": {
    "status": "no_xbrl_debt"
   },
   "TGT": {
-   "asof": "2026-08-01",
-   "filed": "2026-08-28",
+   "asof": "2026-10-31",
+   "filed": "2026-11-25",
    "basis": "LT debt & finance leases incl. current portion",
-   "total_debt_m": 15357.0,
-   "lt_noncurrent_m": 14221.0,
-   "current_m": 1136.0,
+   "total_debt_m": 15330.0,
+   "lt_noncurrent_m": 14187.0,
+   "current_m": 1143.0,
    "cash_m": null,
    "net_debt_m": null,
    "interest_ytd_m": null,
@@ -6171,14 +6215,10 @@
    "eff_rate_pct": null,
    "eff_basis": null,
    "raised_ytd_m": 0.0,
-   "repaid_ytd_m": 1070.0,
+   "repaid_ytd_m": 1111.0,
    "raised_fy_m": 1984.0,
    "repaid_fy_m": 1643.0,
    "series": [
-    [
-     "2024-11-02",
-     15981.0
-    ],
     [
      "2025-02-01",
      15940.0
@@ -6206,6 +6246,10 @@
     [
      "2026-08-01",
      15357.0
+    ],
+    [
+     "2026-10-31",
+     15330.0
     ]
    ],
    "sector": "Consumer Discretionary",
@@ -6221,9 +6265,9 @@
     "family": "long-term debt",
     "asof": "2026-01-31"
    },
-   "shares_out": 454296736,
+   "shares_out": 452742139,
    "invest": {
-    "capex_ytd_m": 2404.0,
+    "capex_ytd_m": 3762.0,
     "ppe_net_m": null,
     "securities_m": null,
     "equity_inv_m": null,
@@ -6231,29 +6275,25 @@
    }
   },
   "MET": {
-   "asof": "2026-06-30",
-   "filed": "2026-08-06",
+   "asof": "2026-09-30",
+   "filed": "2026-11-06",
    "basis": "LT debt & finance leases incl. current maturities",
-   "total_debt_m": 14704.0,
+   "total_debt_m": 14590.0,
    "lt_noncurrent_m": null,
    "current_m": null,
-   "cash_m": 19301.0,
-   "net_debt_m": -4597.0,
+   "cash_m": 19786.0,
+   "net_debt_m": -5196.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": 724.0,
    "interest_fy_end": "2025-12-31",
    "eff_rate_pct": 4.88,
    "eff_basis": "fy",
-   "raised_ytd_m": 65.0,
+   "raised_ytd_m": 70.0,
    "repaid_ytd_m": null,
    "raised_fy_m": 743.0,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-09-30",
-     15682.0
-    ],
     [
      "2024-12-31",
      15551.0
@@ -6281,6 +6321,10 @@
     [
      "2026-06-30",
      14704.0
+    ],
+    [
+     "2026-09-30",
+     14590.0
     ]
    ],
    "sector": "Financials",
@@ -6296,11 +6340,11 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 635476927,
+   "shares_out": 628442143,
    "invest": {
     "capex_ytd_m": null,
     "ppe_net_m": null,
-    "securities_m": 322183.0,
+    "securities_m": 310441.0,
     "equity_inv_m": null,
     "acq_ytd_m": null
    }
@@ -6371,7 +6415,7 @@
     "family": "long-term debt",
     "asof": "2025-12-31"
    },
-   "shares_out": 252857950,
+   "shares_out": 247449496,
    "invest": {
     "capex_ytd_m": 228.0,
     "ppe_net_m": 627.0,
