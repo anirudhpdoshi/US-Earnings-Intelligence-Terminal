@@ -10,6 +10,7 @@ on:
     paths:
       - "scripts/td_fetch.py"
       - "scripts/fmp_fetch.py"
+      - "scripts/massive_fetch.py"
       - ".github/workflows/data-refresh.yml"
 
 permissions:
@@ -34,6 +35,12 @@ jobs:
         env:
           TWELVE_DATA_KEY: ${{ secrets.TWELVE_DATA }}
         run: python3 scripts/td_fetch.py
+      - name: Massive — end-of-day closes where Twelve Data has none (skips without key)
+        if: always()
+        continue-on-error: true
+        env:
+          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+        run: python3 scripts/massive_fetch.py
       - name: FMP — calendar, surprises, transcripts
         continue-on-error: true
         env:
