@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T13:46:40Z",
+ "generated_at": "2026-12-15T15:47:10Z",
  "note": "Estimates are FMP current values at retrieval time - NOT a frozen point-in-time consensus snapshot.",
  "events": [
   {
    "symbol": "CCL",
    "date": "2026-12-18",
    "epsActual": null,
-   "epsEstimated": 0.2214,
+   "epsEstimated": 0.2218,
    "revenueActual": null,
    "revenueEstimated": 6471441000,
    "lastUpdated": "2026-12-15"
