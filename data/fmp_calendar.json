@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-16T09:46:12Z",
+ "generated_at": "2026-12-16T21:51:43Z",
  "note": "Estimates are FMP current values at retrieval time - NOT a frozen point-in-time consensus snapshot.",
  "events": [
   {
    "symbol": "CCL",
    "date": "2026-12-18",
    "epsActual": null,
-   "epsEstimated": 0.2219,
+   "epsEstimated": 0.222,
    "revenueActual": null,
-   "revenueEstimated": 6471441000,
-   "lastUpdated": "2026-12-15"
+   "revenueEstimated": 6470223000,
+   "lastUpdated": "2026-12-16"
   },
   {
    "symbol": "NKE",
@@ -17,8 +17,8 @@
    "epsActual": null,
    "epsEstimated": 0.3859,
    "revenueActual": null,
-   "revenueEstimated": 11145200000,
-   "lastUpdated": "2026-12-15"
+   "revenueEstimated": 11109180000,
+   "lastUpdated": "2026-12-16"
   }
  ]
 }
