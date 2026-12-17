@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:03:40Z",
+ "generated_at": "2026-12-17T18:32:48Z",
  "by_ticker": {
   "NVDA": {
    "asof": "2026-10-25",
@@ -369,29 +369,25 @@
    "status": "no_xbrl_debt"
   },
   "AVGO": {
-   "asof": "2026-08-02",
-   "filed": "2026-09-10",
+   "asof": "2026-11-01",
+   "filed": "2026-12-16",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 59419.0,
-   "lt_noncurrent_m": 57167.0,
-   "current_m": 2252.0,
-   "cash_m": 23975.0,
-   "net_debt_m": 35444.0,
-   "interest_ytd_m": 2355.0,
-   "interest_days": 272,
+   "total_debt_m": 57223.0,
+   "lt_noncurrent_m": 57223.0,
+   "current_m": 0.0,
+   "cash_m": 28624.0,
+   "net_debt_m": 28599.0,
+   "interest_ytd_m": null,
+   "interest_days": null,
    "interest_fy_m": null,
    "interest_fy_end": null,
-   "eff_rate_pct": 6.26,
-   "eff_basis": "ytd",
-   "raised_ytd_m": 4474.0,
-   "repaid_ytd_m": 10528.0,
-   "raised_fy_m": 15666.0,
-   "repaid_fy_m": 18478.0,
+   "eff_rate_pct": null,
+   "eff_basis": null,
+   "raised_ytd_m": null,
+   "repaid_ytd_m": null,
+   "raised_fy_m": 4474.0,
+   "repaid_fy_m": 12780.0,
    "series": [
-    [
-     "2021-10-31",
-     41499.0
-    ],
     [
      "2022-01-30",
      39505.0
@@ -419,28 +415,32 @@
     [
      "2026-08-02",
      59419.0
+    ],
+    [
+     "2026-11-01",
+     57223.0
     ]
    ],
    "sector": "Technology",
    "maturity": {
     "buckets": {
-     "next12": 3152.0,
-     "y2": 2500.0,
-     "y3": 7120.0,
-     "y4": 4655.0,
-     "y5": 6406.0,
-     "after5": 43287.0
+     "next12": 0.0,
+     "y2": 5127.0,
+     "y3": 2405.0,
+     "y4": 6406.0,
+     "y5": 6856.0,
+     "after5": 38033.0
     },
     "family": "long-term debt",
-    "asof": "2025-11-02"
+    "asof": "2026-11-01"
    },
-   "shares_out": 4773629865,
+   "shares_out": 4783976303,
    "invest": {
-    "capex_ytd_m": 1013.0,
-    "ppe_net_m": 3144.0,
+    "capex_ytd_m": 1958.0,
+    "ppe_net_m": 3908.0,
     "securities_m": null,
     "equity_inv_m": null,
-    "acq_ytd_m": null
+    "acq_ytd_m": 435.0
    }
   },
   "TSLA": {
@@ -1218,29 +1218,25 @@
    }
   },
   "ORCL": {
-   "asof": "2026-05-31",
-   "filed": "2026-06-22",
+   "asof": "2026-11-30",
+   "filed": "2026-12-15",
    "basis": "Total debt carrying amount as reported",
-   "total_debt_m": 130105.0,
+   "total_debt_m": 10000.0,
    "lt_noncurrent_m": null,
-   "current_m": 7199.0,
-   "cash_m": 31289.0,
-   "net_debt_m": 98816.0,
-   "interest_ytd_m": null,
-   "interest_days": null,
-   "interest_fy_m": 4599.0,
-   "interest_fy_end": "2026-05-31",
-   "eff_rate_pct": 3.53,
-   "eff_basis": "fy",
+   "current_m": null,
+   "cash_m": 33884.0,
+   "net_debt_m": -23884.0,
+   "interest_ytd_m": 2959.0,
+   "interest_days": 182,
+   "interest_fy_m": null,
+   "interest_fy_end": null,
+   "eff_rate_pct": 12.21,
+   "eff_basis": "ytd",
    "raised_ytd_m": null,
-   "repaid_ytd_m": null,
+   "repaid_ytd_m": 4645.0,
    "raised_fy_m": null,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2023-05-31",
-     90856.0
-    ],
     [
      "2024-05-31",
      87202.0
@@ -1268,6 +1264,10 @@
     [
      "2026-05-31",
      130105.0
+    ],
+    [
+     "2026-11-30",
+     10000.0
     ]
    ],
    "sector": "Technology",
@@ -1283,10 +1283,10 @@
     "family": "long-term debt",
     "asof": "2026-05-31"
    },
-   "shares_out": 3023736000,
+   "shares_out": 3139447000,
    "invest": {
-    "capex_ytd_m": 55663.0,
-    "ppe_net_m": 99957.0,
+    "capex_ytd_m": 59324.0,
+    "ppe_net_m": 152787.0,
     "securities_m": null,
     "equity_inv_m": null,
     "acq_ytd_m": null
@@ -1731,14 +1731,14 @@
    }
   },
   "COST": {
-   "asof": "2026-08-30",
-   "filed": "2026-10-07",
+   "asof": "2026-11-22",
+   "filed": "2026-12-16",
    "basis": "LT noncurrent + current portion + ST borrowings",
-   "total_debt_m": 6162.0,
-   "lt_noncurrent_m": 3914.0,
-   "current_m": 2248.0,
-   "cash_m": 20207.0,
-   "net_debt_m": -14045.0,
+   "total_debt_m": 6161.0,
+   "lt_noncurrent_m": 3912.0,
+   "current_m": 2249.0,
+   "cash_m": 22333.0,
+   "net_debt_m": -16172.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": 145.0,
@@ -1750,10 +1750,6 @@
    "raised_fy_m": 496.0,
    "repaid_fy_m": 69.0,
    "series": [
-    [
-     "2024-11-24",
-     5842.0
-    ],
     [
      "2025-02-16",
      5853.0
@@ -1781,6 +1777,10 @@
     [
      "2026-08-30",
      6162.0
+    ],
+    [
+     "2026-11-22",
+     6161.0
     ]
    ],
    "sector": "Consumer Staples",
@@ -1796,11 +1796,11 @@
     "family": "long-term debt",
     "asof": "2026-08-30"
    },
-   "shares_out": 443129349,
+   "shares_out": 443773236,
    "invest": {
-    "capex_ytd_m": 6435.0,
-    "ppe_net_m": 35633.0,
-    "securities_m": 796.0,
+    "capex_ytd_m": 2180.0,
+    "ppe_net_m": 36805.0,
+    "securities_m": 809.0,
     "equity_inv_m": null,
     "acq_ytd_m": null
    }
@@ -5072,29 +5072,25 @@
    }
   },
   "ACN": {
-   "asof": "2026-08-31",
-   "filed": "2026-10-16",
+   "asof": "2026-11-30",
+   "filed": "2026-12-17",
    "basis": "LT debt & finance leases (noncurrent as reported)",
-   "total_debt_m": 9998.7,
-   "lt_noncurrent_m": 9998.7,
+   "total_debt_m": 8900.2,
+   "lt_noncurrent_m": 8900.2,
    "current_m": null,
-   "cash_m": 12831.5,
-   "net_debt_m": -2832.8,
-   "interest_ytd_m": null,
-   "interest_days": null,
-   "interest_fy_m": 303.4,
-   "interest_fy_end": "2026-08-31",
-   "eff_rate_pct": 3.03,
-   "eff_basis": "fy",
-   "raised_ytd_m": null,
-   "repaid_ytd_m": null,
+   "cash_m": 7388.8,
+   "net_debt_m": 1511.5,
+   "interest_ytd_m": 134.0,
+   "interest_days": 90,
+   "interest_fy_m": null,
+   "interest_fy_end": null,
+   "eff_rate_pct": 7.8,
+   "eff_basis": "ytd",
+   "raised_ytd_m": 997.4,
+   "repaid_ytd_m": 99.7,
    "raised_fy_m": 4979.2,
    "repaid_fy_m": 0.0,
    "series": [
-    [
-     "2024-11-30",
-     5039.5
-    ],
     [
      "2025-02-28",
      5042.1
@@ -5122,6 +5118,10 @@
     [
      "2026-08-31",
      9998.7
+    ],
+    [
+     "2026-11-30",
+     8900.2
     ]
    ],
    "sector": "Technology",
@@ -5138,10 +5138,10 @@
    },
    "shares_out": 637016143,
    "invest": {
-    "capex_ytd_m": 742.7,
-    "ppe_net_m": 1721.7,
+    "capex_ytd_m": 238.9,
+    "ppe_net_m": 1773.8,
     "securities_m": null,
-    "equity_inv_m": 355.9,
+    "equity_inv_m": 339.7,
     "acq_ytd_m": null
    }
   },
