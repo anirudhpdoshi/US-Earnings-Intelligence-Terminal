@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T21:42:05Z",
+ "generated_at": "2026-12-18T01:04:33Z",
  "source": "index quotes via market data feed",
  "asof": "live futures quote \u00b7 latest feed run (futures trade nearly 24h \u2014 includes extended hours)",
  "rows": [
   {
    "sym": "ES",
    "name": "S&P 500 FUTURES \u00b7 DEC",
-   "price": 7255.75,
-   "chg": 3.17088,
-   "chg_pts": 223
+   "price": 7241,
+   "chg": -0.27201,
+   "chg_pts": -19.75
   }
  ]
 }

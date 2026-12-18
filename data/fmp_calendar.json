@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:42:54Z",
+ "generated_at": "2026-12-18T01:04:33Z",
  "note": "Estimates are FMP current values at retrieval time - NOT a frozen point-in-time consensus snapshot.",
  "events": [
   {
@@ -9,15 +9,6 @@
    "epsEstimated": 0.2221,
    "revenueActual": null,
    "revenueEstimated": 6470777000,
-   "lastUpdated": "2026-12-17"
-  },
-  {
-   "symbol": "NKE",
-   "date": "2026-12-17",
-   "epsActual": 0.37,
-   "epsEstimated": 0.3859,
-   "revenueActual": 11023000000,
-   "revenueEstimated": 11109180000,
    "lastUpdated": "2026-12-17"
   }
  ]
