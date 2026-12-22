@@ -1,708 +1,708 @@
 {
- "generated_at": "2026-12-22T02:59:55Z",
+ "generated_at": "2026-12-22T20:05:29Z",
  "source": "Twelve Data",
  "basis": "Delayed quotes - not real-time; always display with source and timestamp",
  "count": 100,
  "quotes": {
   "NVDA": {
-   "price": 141.44,
-   "prev_close": 141.22,
-   "change_pct": 0.15578616,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 135.16,
+   "prev_close": 141.44,
+   "change_pct": -4.44005,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "AAPL": {
-   "price": 342.01001,
-   "prev_close": 337.76001,
-   "change_pct": 1.25829,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 341.6,
+   "prev_close": 342.01001,
+   "change_pct": -0.11988239,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MSFT": {
-   "price": 458.76001,
-   "prev_close": 452.14999,
-   "change_pct": 1.46191,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 457.13,
+   "prev_close": 458.76001,
+   "change_pct": -0.35530773,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "GOOGL": {
-   "price": 290.16,
-   "prev_close": 282.48999,
-   "change_pct": 2.71515,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 289.27,
+   "prev_close": 290.16,
+   "change_pct": -0.30672858,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "AMZN": {
-   "price": 269.62,
-   "prev_close": 264.38,
-   "change_pct": 1.98199,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 272.06,
+   "prev_close": 269.62,
+   "change_pct": 0.9049792,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "TSM": {
-   "price": 358.040009,
-   "prev_close": 355.059998,
-   "change_pct": 0.83929787,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 345.99,
+   "prev_close": 358.040009,
+   "change_pct": -3.36555,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "AVGO": {
-   "price": 399.79001,
-   "prev_close": 391.049988,
-   "change_pct": 2.23501,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 388.41,
+   "prev_close": 399.79001,
+   "change_pct": -2.8465,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "TSLA": {
-   "price": 391.54001,
-   "prev_close": 393.32999,
-   "change_pct": -0.45508303,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 391.9,
+   "prev_close": 391.54001,
+   "change_pct": 0.091942445,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "META": {
-   "price": 722.48999,
-   "prev_close": 712.46002,
-   "change_pct": 1.40779,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 733.09,
+   "prev_close": 722.48999,
+   "change_pct": 1.46715,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "BRK.B": {
-   "price": 577.73999,
-   "prev_close": 576.16998,
-   "change_pct": 0.2724903,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 582.425,
+   "prev_close": 577.73999,
+   "change_pct": 0.81092011,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "LLY": {
-   "price": 1314.46997,
-   "prev_close": 1315.0,
-   "change_pct": -0.04030641,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 1319.03,
+   "prev_close": 1314.46997,
+   "change_pct": 0.34691012,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "WMT": {
-   "price": 121.66,
-   "prev_close": 121.78,
-   "change_pct": -0.098534339,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 122.4,
+   "prev_close": 121.66,
+   "change_pct": 0.60824948,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "JPM": {
-   "price": 305.92999,
-   "prev_close": 304.23001,
-   "change_pct": 0.55878172,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 307.35,
+   "prev_close": 305.92999,
+   "change_pct": 0.46416087,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "V": {
-   "price": 432.70001,
-   "prev_close": 428.20999,
-   "change_pct": 1.048556,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 437.335,
+   "prev_close": 432.70001,
+   "change_pct": 1.071178,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MU": {
-   "price": 800.0,
-   "prev_close": 806.37,
-   "change_pct": -0.78995934,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 768.805,
+   "prev_close": 800.0,
+   "change_pct": -3.89938,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "XOM": {
-   "price": 155.89999,
-   "prev_close": 154.31,
-   "change_pct": 1.030391,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 158.84,
+   "prev_close": 155.89999,
+   "change_pct": 1.88583,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "JNJ": {
-   "price": 254.42999,
-   "prev_close": 254.11,
-   "change_pct": 0.12592659,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 254.57,
+   "prev_close": 254.42999,
+   "change_pct": 0.055027838,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MA": {
-   "price": 658.98999,
-   "prev_close": 654.79999,
-   "change_pct": 0.63989043,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 667.65,
+   "prev_close": 658.98999,
+   "change_pct": 1.31413,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "AMD": {
-   "price": 504.94,
-   "prev_close": 512.84003,
-   "change_pct": -1.54045,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 471.495,
+   "prev_close": 504.94,
+   "change_pct": -6.62356,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ORCL": {
-   "price": 120.98,
-   "prev_close": 120.46,
-   "change_pct": 0.43168212,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 117.47,
+   "prev_close": 120.98,
+   "change_pct": -2.90131,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "PG": {
-   "price": 173.059998,
-   "prev_close": 174.28,
-   "change_pct": -0.70002366,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 174.18,
+   "prev_close": 173.059998,
+   "change_pct": 0.64717581,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "HD": {
-   "price": 327.56,
-   "prev_close": 332.20001,
-   "change_pct": -1.39675,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 329.6,
+   "prev_close": 327.56,
+   "change_pct": 0.62278742,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CVX": {
-   "price": 204.28999,
-   "prev_close": 200.57001,
-   "change_pct": 1.85471,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 208.28,
+   "prev_close": 204.28999,
+   "change_pct": 1.95311,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "BAC": {
-   "price": 46.9,
-   "prev_close": 46.56,
-   "change_pct": 0.73024086,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 46.44,
+   "prev_close": 46.9,
+   "change_pct": -0.98081346,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ABBV": {
-   "price": 287.32999,
-   "prev_close": 285.17001,
-   "change_pct": 0.75743348,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 288.27,
+   "prev_close": 287.32999,
+   "change_pct": 0.32715466,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "NFLX": {
-   "price": 63.07,
-   "prev_close": 61.53,
-   "change_pct": 2.50285,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 63.35,
+   "prev_close": 63.07,
+   "change_pct": 0.44395165,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "COST": {
-   "price": 1030.56006,
-   "prev_close": 1041.02002,
-   "change_pct": -1.00478,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 1044.78,
+   "prev_close": 1030.56006,
+   "change_pct": 1.37983,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "KO": {
-   "price": 92.78,
-   "prev_close": 93.38,
-   "change_pct": -0.64253426,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 93.37,
+   "prev_close": 92.78,
+   "change_pct": 0.63591424,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CSCO": {
-   "price": 131.5,
-   "prev_close": 130.97,
-   "change_pct": 0.40467189,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 129.49,
+   "prev_close": 131.5,
+   "change_pct": -1.52852,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "PLTR": {
-   "price": 207.039993,
-   "prev_close": 204.25999,
-   "change_pct": 1.36101,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 204.5,
+   "prev_close": 207.039993,
+   "change_pct": -1.22681,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MRK": {
-   "price": 136.080002,
-   "prev_close": 136.020004,
-   "change_pct": 0.044109364,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 136.86,
+   "prev_close": 136.080002,
+   "change_pct": 0.57319089,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ASML": {
-   "price": 1408.56006,
-   "prev_close": 1434.43005,
-   "change_pct": -1.8035,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 1345.52,
+   "prev_close": 1408.56006,
+   "change_pct": -4.4755,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "PEP": {
-   "price": 136.83,
-   "prev_close": 139.37,
-   "change_pct": -1.82248,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 138.705,
+   "prev_close": 136.83,
+   "change_pct": 1.37031,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "TMUS": {
-   "price": 168.55,
-   "prev_close": 164.96001,
-   "change_pct": 2.17628,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 168.385,
+   "prev_close": 168.55,
+   "change_pct": -0.097895609,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "WFC": {
-   "price": 78.25,
-   "prev_close": 78.4,
-   "change_pct": -0.19132847,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 78.24,
+   "prev_close": 78.25,
+   "change_pct": -0.012779553,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CRM": {
-   "price": 155.35001,
-   "prev_close": 157.66,
-   "change_pct": -1.46518,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 154.44,
+   "prev_close": 155.35001,
+   "change_pct": -0.58577796,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "IBM": {
-   "price": 281.44,
-   "prev_close": 276.57999,
-   "change_pct": 1.75718,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 280.42,
+   "prev_close": 281.44,
+   "change_pct": -0.36242269,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "GE": {
-   "price": 349.22,
-   "prev_close": 339.44,
-   "change_pct": 2.88122,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 346.79,
+   "prev_close": 349.22,
+   "change_pct": -0.69583678,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CAT": {
-   "price": 581.44,
-   "prev_close": 571.10999,
-   "change_pct": 1.80876,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 573.52,
+   "prev_close": 581.44,
+   "change_pct": -1.36214,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "GS": {
-   "price": 820.70001,
-   "prev_close": 822.91998,
-   "change_pct": -0.2697675,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 811.52,
+   "prev_close": 820.70001,
+   "change_pct": -1.11856,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MS": {
-   "price": 168.39999,
-   "prev_close": 168.21001,
-   "change_pct": 0.11294642,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 166.91,
+   "prev_close": 168.39999,
+   "change_pct": -0.88479451,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "UNH": {
-   "price": 348.73001,
-   "prev_close": 347.28,
-   "change_pct": 0.41753404,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 345.4,
+   "prev_close": 348.73001,
+   "change_pct": -0.95489659,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MCD": {
-   "price": 281.54001,
-   "prev_close": 282.60001,
-   "change_pct": -0.37508759,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 283.67,
+   "prev_close": 281.54001,
+   "change_pct": 0.75655018,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ABT": {
-   "price": 105.55,
-   "prev_close": 104.93,
-   "change_pct": 0.59087272,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 106.21,
+   "prev_close": 105.55,
+   "change_pct": 0.62529316,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "PM": {
-   "price": 180.67999,
-   "prev_close": 180.94,
-   "change_pct": -0.14369944,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 182.24,
+   "prev_close": 180.67999,
+   "change_pct": 0.863409,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "RTX": {
-   "price": 205.41,
-   "prev_close": 201.7,
-   "change_pct": 1.83937,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 206.235,
+   "prev_close": 205.41,
+   "change_pct": 0.40163396,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "AMGN": {
-   "price": 470.13,
-   "prev_close": 475.54001,
-   "change_pct": -1.13765,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 467.165,
+   "prev_close": 470.13,
+   "change_pct": -0.63067765,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "T": {
-   "price": 23.57,
-   "prev_close": 23.62,
-   "change_pct": -0.21168985,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 23.87,
+   "prev_close": 23.57,
+   "change_pct": 1.27281,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "DIS": {
-   "price": 130.73,
-   "prev_close": 129.12,
-   "change_pct": 1.2469,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 131.96,
+   "prev_close": 130.73,
+   "change_pct": 0.9408738,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "INTC": {
-   "price": 59.2,
-   "prev_close": 58.8,
-   "change_pct": 0.68027471,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 56.665,
+   "prev_close": 59.2,
+   "change_pct": -4.2821,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "QCOM": {
-   "price": 165.14999,
-   "prev_close": 168.85001,
-   "change_pct": -2.1913,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 161.905,
+   "prev_close": 165.14999,
+   "change_pct": -1.96488,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "TXN": {
-   "price": 299.029999,
-   "prev_close": 299.89999,
-   "change_pct": -0.29009508,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 289.85,
+   "prev_close": 299.029999,
+   "change_pct": -3.069926,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "BLK": {
-   "price": 1117.80005,
-   "prev_close": 1106.31006,
-   "change_pct": 1.038587,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 1115.82,
+   "prev_close": 1117.80005,
+   "change_pct": -0.17713802,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "SCHW": {
-   "price": 94.040001,
-   "prev_close": 92.78,
-   "change_pct": 1.35805,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 94.59,
+   "prev_close": 94.040001,
+   "change_pct": 0.58485653,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "LRCX": {
-   "price": 191.13,
-   "prev_close": 197.17999,
-   "change_pct": -3.068256,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 179.57,
+   "prev_close": 191.13,
+   "change_pct": -6.048242,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "AMAT": {
-   "price": 317.75,
-   "prev_close": 328.26001,
-   "change_pct": -3.20173,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 298.87,
+   "prev_close": 317.75,
+   "change_pct": -5.94178,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "KLAC": {
-   "price": 147.039993,
-   "prev_close": 152.82001,
-   "change_pct": -3.78224,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 138.325,
+   "prev_close": 147.039993,
+   "change_pct": -5.92695,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "PANW": {
-   "price": 493.26001,
-   "prev_close": 487.45001,
-   "change_pct": 1.19192,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 492.26,
+   "prev_close": 493.26001,
+   "change_pct": -0.20273481,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CRWD": {
-   "price": 256.12,
-   "prev_close": 255.14,
-   "change_pct": 0.38410117,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 253.03,
+   "prev_close": 256.12,
+   "change_pct": -1.20646,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ADI": {
-   "price": 368.22,
-   "prev_close": 367.14999,
-   "change_pct": 0.29143602,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 357.09,
+   "prev_close": 368.22,
+   "change_pct": -3.02265,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ISRG": {
-   "price": 429.89999,
-   "prev_close": 417.48999,
-   "change_pct": 2.97253,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 429.965,
+   "prev_close": 429.89999,
+   "change_pct": 0.015121215,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "GILD": {
-   "price": 155.66,
-   "prev_close": 156.56,
-   "change_pct": -0.57485559,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 161.35,
+   "prev_close": 155.66,
+   "change_pct": 3.6554,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "VRTX": {
-   "price": 524.14001,
-   "prev_close": 524.96002,
-   "change_pct": -0.15620377,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 516.03,
+   "prev_close": 524.14001,
+   "change_pct": -1.5473,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "BKNG": {
-   "price": 151.25,
-   "prev_close": 153.22,
-   "change_pct": -1.28573,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 153.28,
+   "prev_close": 151.25,
+   "change_pct": 1.34215,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "SBUX": {
-   "price": 103.44,
-   "prev_close": 104.88,
-   "change_pct": -1.37299,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 104.79,
+   "prev_close": 103.44,
+   "change_pct": 1.3051,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MDLZ": {
-   "price": 62.71,
-   "prev_close": 63.11,
-   "change_pct": -0.63381639,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 62.645,
+   "prev_close": 62.71,
+   "change_pct": -0.10365027,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "REGN": {
-   "price": 1029.85999,
-   "prev_close": 1029.90002,
-   "change_pct": -0.003887665,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 1036.46,
+   "prev_close": 1029.85999,
+   "change_pct": 0.64086524,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "C": {
-   "price": 110.65,
-   "prev_close": 110.44,
-   "change_pct": 0.19014766,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 109.96,
+   "prev_close": 110.65,
+   "change_pct": -0.62358926,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "BA": {
-   "price": 161.17999,
-   "prev_close": 156.34,
-   "change_pct": 3.095815,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 161.14,
+   "prev_close": 161.17999,
+   "change_pct": -0.024812432,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "UPS": {
-   "price": 112.34,
-   "prev_close": 109.9,
-   "change_pct": 2.2202,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 112.89,
+   "prev_close": 112.34,
+   "change_pct": 0.48958846,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "HON": {
-   "price": 229.60001,
-   "prev_close": 227.5,
-   "change_pct": 0.92307961,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 229.045,
+   "prev_close": 229.60001,
+   "change_pct": -0.24172739,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "LMT": {
-   "price": 609.81,
-   "prev_close": 601.15997,
-   "change_pct": 1.43889,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 614.79,
+   "prev_close": 609.81,
+   "change_pct": 0.81664821,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "AXP": {
-   "price": 299.53,
-   "prev_close": 302.22,
-   "change_pct": -0.89008088,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 299.81,
+   "prev_close": 299.53,
+   "change_pct": 0.093480193,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "PGR": {
-   "price": 224.52,
-   "prev_close": 226.080002,
-   "change_pct": -0.69002015,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 226.55,
+   "prev_close": 224.52,
+   "change_pct": 0.90414916,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CB": {
-   "price": 355.37,
-   "prev_close": 354.56,
-   "change_pct": 0.22845148,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 359.47,
+   "prev_close": 355.37,
+   "change_pct": 1.15373,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ETN": {
-   "price": 337.040009,
-   "prev_close": 335.34,
-   "change_pct": 0.50695182,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 328.745,
+   "prev_close": 337.040009,
+   "change_pct": -2.46113,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "DHR": {
-   "price": 238.5,
-   "prev_close": 233.17,
-   "change_pct": 2.28589,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 236.835,
+   "prev_close": 238.5,
+   "change_pct": -0.69811321,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "TMO": {
-   "price": 721.57001,
-   "prev_close": 712.39001,
-   "change_pct": 1.28862,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 717.74,
+   "prev_close": 721.57001,
+   "change_pct": -0.53078804,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ACN": {
-   "price": 218.71001,
-   "prev_close": 222.14999,
-   "change_pct": -1.5485,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 220.17,
+   "prev_close": 218.71001,
+   "change_pct": 0.66754755,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "LIN": {
-   "price": 500.5,
-   "prev_close": 494.14999,
-   "change_pct": 1.28504,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 502.56,
+   "prev_close": 500.5,
+   "change_pct": 0.41158841,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "SHOP": {
-   "price": 173.64999,
-   "prev_close": 165.71001,
-   "change_pct": 4.7915,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 173.95,
+   "prev_close": 173.64999,
+   "change_pct": 0.17276482,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MELI": {
-   "price": 1488.75,
-   "prev_close": 1456.64001,
-   "change_pct": 2.20439,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 1514.76,
+   "prev_close": 1488.75,
+   "change_pct": 1.7471,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ARM": {
-   "price": 197.2,
-   "prev_close": 195.25,
-   "change_pct": 0.99871803,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 187.2,
+   "prev_close": 197.2,
+   "change_pct": -5.070992,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "APP": {
-   "price": 496.16,
-   "prev_close": 491.70999,
-   "change_pct": 0.90500748,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 494.19,
+   "prev_close": 496.16,
+   "change_pct": -0.39705007,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "UBER": {
-   "price": 60.42,
-   "prev_close": 59.83,
-   "change_pct": 0.98612121,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 61.145,
+   "prev_close": 60.42,
+   "change_pct": 1.19994,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "NOW": {
-   "price": 78.59,
-   "prev_close": 79.49,
-   "change_pct": -1.13222,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 78.08,
+   "prev_close": 78.59,
+   "change_pct": -0.64893289,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "INTU": {
-   "price": 276.47,
-   "prev_close": 277.76001,
-   "change_pct": -0.46443278,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 276.875,
+   "prev_close": 276.47,
+   "change_pct": 0.14648923,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ADP": {
-   "price": 307.76001,
-   "prev_close": 311.019989,
-   "change_pct": -1.048157,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 310.27,
+   "prev_close": 307.76001,
+   "change_pct": 0.81556738,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "COP": {
-   "price": 132.37,
-   "prev_close": 129.81,
-   "change_pct": 1.97211,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 135.5,
+   "prev_close": 132.37,
+   "change_pct": 2.36459,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "SLB": {
-   "price": 45.76,
-   "prev_close": 44.82,
-   "change_pct": 2.097275,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 46.255,
+   "prev_close": 45.76,
+   "change_pct": 1.081734,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "VZ": {
-   "price": 50.18,
-   "prev_close": 50.11,
-   "change_pct": 0.13969207,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 50.27,
+   "prev_close": 50.18,
+   "change_pct": 0.17935372,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CMCSA": {
-   "price": 26.23,
-   "prev_close": 26.62,
-   "change_pct": -1.46507,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 26.645,
+   "prev_close": 26.23,
+   "change_pct": 1.58216,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "PFE": {
-   "price": 26.11,
-   "prev_close": 25.79,
-   "change_pct": 1.24079,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 26.24,
+   "prev_close": 26.11,
+   "change_pct": 0.49789118,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "BMY": {
-   "price": 55.75,
-   "prev_close": 54.98,
-   "change_pct": 1.40051,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 56.18,
+   "prev_close": 55.75,
+   "change_pct": 0.77130045,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CVS": {
-   "price": 79.11,
-   "prev_close": 79.010002,
-   "change_pct": 0.12656432,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 79.26,
+   "prev_close": 79.11,
+   "change_pct": 0.18960863,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "CI": {
-   "price": 260.63,
-   "prev_close": 254.72,
-   "change_pct": 2.3202,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 263.16,
+   "prev_close": 260.63,
+   "change_pct": 0.97072289,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ANET": {
-   "price": 230.67,
-   "prev_close": 226.2,
-   "change_pct": 1.97613,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 225.62,
+   "prev_close": 230.67,
+   "change_pct": -2.18927,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "TGT": {
-   "price": 159.19,
-   "prev_close": 166.83,
-   "change_pct": -4.57951,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 159.81,
+   "prev_close": 159.19,
+   "change_pct": 0.38947016,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "MET": {
-   "price": 90.48,
-   "prev_close": 89.32,
-   "change_pct": 1.29871,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 90.17,
+   "prev_close": 90.48,
+   "change_pct": -0.34262085,
+   "datetime": "2026-12-22",
+   "market_open": true
   },
   "ALL": {
-   "price": 257.79001,
-   "prev_close": 256.23999,
-   "change_pct": 0.60490882,
-   "datetime": "2026-12-21",
-   "market_open": false
+   "price": 258.465,
+   "prev_close": 257.79001,
+   "change_pct": 0.26183771,
+   "datetime": "2026-12-22",
+   "market_open": true
   }
  }
 }
