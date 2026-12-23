@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:42:54Z",
+ "generated_at": "2026-12-23T22:21:48Z",
  "by_ticker": {
   "NVDA": {
    "asof": "2026-10-25",
@@ -399,38 +399,40 @@
    }
   },
   "MU": {
-   "asof": "2026-09-03",
+   "asof": "2026-12-03",
    "sector": "Technology",
-   "basis": "FY",
+   "basis": "TTM",
    "inputs_m": {
-    "revenue": 133188.0,
-    "operating_income": 99340.0,
-    "net_income": 84969.0,
-    "ebitda": 108843.0,
-    "fcf": 58963.0,
+    "revenue": 183158.0,
+    "operating_income": 145967.0,
+    "net_income": 126940.0,
+    "ebitda": 155853.0,
+    "fcf": 90979.0,
     "interest_used": null,
-    "ocf": 89675.0,
-    "capex": 30712.0
+    "ocf": 129512.0,
+    "capex": 38533.0
    },
    "ratios": {
-    "gross_margin": 80.72,
-    "operating_margin": 74.59,
-    "net_margin": 63.8,
-    "ebitda_margin": 81.72,
-    "fcf_margin": 44.27,
-    "capex_intensity": 23.06,
-    "sbc_pct": 1.0,
-    "rd_intensity": 4.24,
-    "debt_ebitda": 0.04,
-    "net_debt_ebitda": -0.31,
-    "fcf_conversion": 59.35,
-    "current_ratio": 3.31,
-    "debt_capital": 3.28,
-    "roe": 61.4,
-    "roa": 43.38,
-    "roic": 80.83,
-    "payout_pct": 2.14,
-    "inventory_turns": 2.48
+    "gross_margin": 84.64,
+    "operating_margin": 79.69,
+    "net_margin": 69.31,
+    "ebitda_margin": 85.09,
+    "fcf_margin": 49.67,
+    "capex_intensity": 21.04,
+    "sbc_pct": 0.82,
+    "rd_intensity": 3.46,
+    "debt_ebitda": 0.03,
+    "net_debt_ebitda": -0.37,
+    "fcf_conversion": 62.33,
+    "current_ratio": 4.11,
+    "debt_capital": 2.33,
+    "roe": 68.92,
+    "roa": 47.85,
+    "roic": 90.25,
+    "payout_pct": 1.1,
+    "rev_growth_pct": 366.27,
+    "inventory_turns": 2.56,
+    "rule40": 415.94
    }
   },
   "XOM": {

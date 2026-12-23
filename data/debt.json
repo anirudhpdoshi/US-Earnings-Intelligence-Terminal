@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:42:54Z",
+ "generated_at": "2026-12-23T22:21:48Z",
  "by_ticker": {
   "NVDA": {
    "asof": "2026-10-25",
@@ -875,14 +875,14 @@
    }
   },
   "MU": {
-   "asof": "2026-09-03",
-   "filed": "2026-10-09",
+   "asof": "2026-12-03",
+   "filed": "2026-12-18",
    "basis": "LT debt & finance leases (noncurrent as reported)",
-   "total_debt_m": 4688.0,
-   "lt_noncurrent_m": 4688.0,
+   "total_debt_m": 4388.0,
+   "lt_noncurrent_m": 4388.0,
    "current_m": null,
-   "cash_m": 38364.0,
-   "net_debt_m": -33676.0,
+   "cash_m": 62493.0,
+   "net_debt_m": -58105.0,
    "interest_ytd_m": null,
    "interest_days": null,
    "interest_fy_m": null,
@@ -894,10 +894,6 @@
    "raised_fy_m": 0.0,
    "repaid_fy_m": null,
    "series": [
-    [
-     "2024-11-28",
-     13252.0
-    ],
     [
      "2025-02-27",
      13851.0
@@ -925,6 +921,10 @@
     [
      "2026-09-03",
      4688.0
+    ],
+    [
+     "2026-12-03",
+     4388.0
     ]
    ],
    "sector": "Technology",
@@ -940,9 +940,9 @@
     "family": "long-term debt",
     "asof": "2026-09-03"
    },
-   "shares_out": 1131423212,
+   "shares_out": 1130655076,
    "invest": {
-    "capex_ytd_m": 30712.0,
+    "capex_ytd_m": 13210.0,
     "ppe_net_m": null,
     "securities_m": null,
     "equity_inv_m": null,
