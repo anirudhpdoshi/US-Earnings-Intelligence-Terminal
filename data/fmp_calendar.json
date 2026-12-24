@@ -1,5 +1,15 @@
 {
- "generated_at": "2026-12-23T22:21:48Z",
+ "generated_at": "2026-12-24T01:50:54Z",
  "note": "Estimates are FMP current values at retrieval time - NOT a frozen point-in-time consensus snapshot.",
- "events": []
+ "events": [
+  {
+   "symbol": "TLRY",
+   "date": "2027-01-07",
+   "epsActual": null,
+   "epsEstimated": -0.158,
+   "revenueActual": null,
+   "revenueEstimated": 264370900,
+   "lastUpdated": "2026-12-19"
+  }
+ ]
 }
