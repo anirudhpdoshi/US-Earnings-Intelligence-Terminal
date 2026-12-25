@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:23:07Z",
+ "generated_at": "2026-12-25T01:42:48Z",
  "source": "Twelve Data",
  "basis": "Delayed quotes - not real-time; always display with source and timestamp",
  "count": 100,
@@ -19,16 +19,16 @@
    "market_open": false
   },
   "MSFT": {
-   "price": 466.81,
-   "prev_close": 460.10001,
-   "change_pct": 1.45838,
+   "price": 466.63,
+   "prev_close": 460.20999,
+   "change_pct": 1.39502,
    "datetime": "2026-12-24",
    "market_open": false
   },
   "GOOGL": {
-   "price": 292.98999,
-   "prev_close": 289.35999,
-   "change_pct": 1.25449,
+   "price": 292.91,
+   "prev_close": 289.42001,
+   "change_pct": 1.20586,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -47,9 +47,9 @@
    "market_open": false
   },
   "AVGO": {
-   "price": 398.35001,
-   "prev_close": 399.35999,
-   "change_pct": -0.25289946,
+   "price": 398.38,
+   "prev_close": 399.64999,
+   "change_pct": -0.31777531,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -83,8 +83,8 @@
   },
   "WMT": {
    "price": 124.71,
-   "prev_close": 123.3,
-   "change_pct": 1.14355,
+   "prev_close": 123.35,
+   "change_pct": 1.10255,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -180,9 +180,9 @@
    "market_open": false
   },
   "NFLX": {
-   "price": 65.62,
+   "price": 65.59,
    "prev_close": 64.75,
-   "change_pct": 1.34363,
+   "change_pct": 1.29729,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -222,9 +222,9 @@
    "market_open": false
   },
   "ASML": {
-   "price": 1345.5,
+   "price": 1344.54004,
    "prev_close": 1365.01001,
-   "change_pct": -1.42929,
+   "change_pct": -1.49962,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -348,16 +348,16 @@
    "market_open": false
   },
   "INTC": {
-   "price": 57.080002,
-   "prev_close": 57.945,
-   "change_pct": -1.49279,
+   "price": 57.07,
+   "prev_close": 58.0,
+   "change_pct": -1.60345,
    "datetime": "2026-12-24",
    "market_open": false
   },
   "QCOM": {
-   "price": 164.96001,
-   "prev_close": 164.16499,
-   "change_pct": 0.48427708,
+   "price": 164.86,
+   "prev_close": 164.19,
+   "change_pct": 0.40806271,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -390,9 +390,9 @@
    "market_open": false
   },
   "AMAT": {
-   "price": 297.59,
-   "prev_close": 302.25,
-   "change_pct": -1.54177,
+   "price": 297.51999,
+   "prev_close": 302.12,
+   "change_pct": -1.52258,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -418,16 +418,16 @@
    "market_open": false
   },
   "ADI": {
-   "price": 359.72,
-   "prev_close": 362.70999,
-   "change_pct": -0.82434736,
+   "price": 359.32001,
+   "prev_close": 362.62,
+   "change_pct": -0.91004022,
    "datetime": "2026-12-24",
    "market_open": false
   },
   "ISRG": {
-   "price": 438.70001,
-   "prev_close": 436.089996,
-   "change_pct": 0.59850395,
+   "price": 438.28,
+   "prev_close": 436.0,
+   "change_pct": 0.5229355,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -453,9 +453,9 @@
    "market_open": false
   },
   "SBUX": {
-   "price": 106.69,
-   "prev_close": 105.41,
-   "change_pct": 1.2143,
+   "price": 106.66,
+   "prev_close": 105.4,
+   "change_pct": 1.19545,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -467,9 +467,9 @@
    "market_open": false
   },
   "REGN": {
-   "price": 1050.02002,
+   "price": 1049.51001,
    "prev_close": 1043.33997,
-   "change_pct": 0.64025667,
+   "change_pct": 0.59137425,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -495,9 +495,9 @@
    "market_open": false
   },
   "HON": {
-   "price": 234.38,
-   "prev_close": 231.81,
-   "change_pct": 1.10867,
+   "price": 234.48,
+   "prev_close": 231.82001,
+   "change_pct": 1.14744,
    "datetime": "2026-12-24",
    "market_open": false
   },
@@ -565,9 +565,9 @@
    "market_open": false
   },
   "SHOP": {
-   "price": 180.0099945,
-   "prev_close": 178.44501,
-   "change_pct": 0.87701371,
+   "price": 179.99001,
+   "prev_close": 178.48,
+   "change_pct": 0.84603866,
    "datetime": "2026-12-24",
    "market_open": false
   },
