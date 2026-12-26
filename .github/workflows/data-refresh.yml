@@ -21,7 +21,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # On a day when New York is closed a timed run stops here: there is nothing new and it would only use up the day's API calls.
+  open:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.d.outputs.go }}
+    steps:
+      - id: d
+        run: |
+          d=$(TZ=America/New_York date +%F); go=yes
+          if [ "${{ github.event_name }}" = schedule ]; then
+            case "$d" in
+              2026-12-25|2027-01-01|2027-01-18|2027-02-15|2027-03-26|2027-05-31|2027-06-18|2027-07-05|2027-09-06|2027-11-25|2027-12-24) go=no ;;
+            esac
+          fi
+          echo "$d: $go"; echo "go=$go" >> "$GITHUB_OUTPUT"
   refresh:
+    needs: open
+    if: needs.open.outputs.go == 'yes'
     runs-on: ubuntu-latest
     # Twelve Data is paced to the Basic plan's 8 credits/minute, so a run
     # takes roughly 15-20 minutes.
