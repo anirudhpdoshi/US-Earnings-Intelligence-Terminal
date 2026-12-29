@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:31:14Z",
+ "generated_at": "2026-12-29T01:27:28Z",
  "source": "Twelve Data",
  "basis": "Delayed quotes - not real-time; always display with source and timestamp",
  "count": 100,
@@ -12,9 +12,9 @@
    "market_open": false
   },
   "AAPL": {
-   "price": 343.76999,
+   "price": 343.76001,
    "prev_close": 345.67001,
-   "change_pct": -0.54966423,
+   "change_pct": -0.55255116,
    "datetime": "2026-12-28",
    "market_open": false
   },
@@ -33,9 +33,9 @@
    "market_open": false
   },
   "AMZN": {
-   "price": 273.98001,
+   "price": 274.040009,
    "prev_close": 274.20999,
-   "change_pct": -0.0838702,
+   "change_pct": -0.06199005,
    "datetime": "2026-12-28",
    "market_open": false
   },
@@ -47,9 +47,9 @@
    "market_open": false
   },
   "AVGO": {
-   "price": 404.28,
+   "price": 404.12,
    "prev_close": 398.38,
-   "change_pct": 1.481,
+   "change_pct": 1.44083,
    "datetime": "2026-12-28",
    "market_open": false
   },
@@ -103,9 +103,9 @@
    "market_open": false
   },
   "MU": {
-   "price": 745.63,
+   "price": 746.26001,
    "prev_close": 760.19,
-   "change_pct": -1.91531,
+   "change_pct": -1.83244,
    "datetime": "2026-12-28",
    "market_open": false
   },
@@ -131,9 +131,9 @@
    "market_open": false
   },
   "AMD": {
-   "price": 484.39999,
+   "price": 484.13,
    "prev_close": 481.10001,
-   "change_pct": 0.68592554,
+   "change_pct": 0.62980643,
    "datetime": "2026-12-28",
    "market_open": false
   },
@@ -222,9 +222,9 @@
    "market_open": false
   },
   "ASML": {
-   "price": 1401.51001,
+   "price": 1402.10999,
    "prev_close": 1344.54004,
-   "change_pct": 4.23713,
+   "change_pct": 4.28176,
    "datetime": "2026-12-28",
    "market_open": false
   },
@@ -327,9 +327,9 @@
    "market_open": false
   },
   "AMGN": {
-   "price": 474.87,
+   "price": 474.82999,
    "prev_close": 476.44,
-   "change_pct": -0.32952886,
+   "change_pct": -0.33792626,
    "datetime": "2026-12-28",
    "market_open": false
   },
@@ -362,9 +362,9 @@
    "market_open": false
   },
   "TXN": {
-   "price": 295.29001,
+   "price": 295.19,
    "prev_close": 293.69,
-   "change_pct": 0.5447942,
+   "change_pct": 0.51074262,
    "datetime": "2026-12-28",
    "market_open": false
   },
@@ -439,16 +439,16 @@
    "market_open": false
   },
   "VRTX": {
-   "price": 522.5,
+   "price": 522.51001,
    "prev_close": 525.40997,
-   "change_pct": -0.5538481,
+   "change_pct": -0.55194296,
    "datetime": "2026-12-28",
    "market_open": false
   },
   "BKNG": {
-   "price": 151.59,
+   "price": 151.58,
    "prev_close": 153.0,
-   "change_pct": -0.92157102,
+   "change_pct": -0.92810338,
    "datetime": "2026-12-28",
    "market_open": false
   },
