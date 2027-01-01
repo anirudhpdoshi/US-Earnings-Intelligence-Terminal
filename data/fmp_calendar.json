@@ -1,7 +1,25 @@
 {
- "generated_at": "2026-12-31T23:03:37Z",
+ "generated_at": "2027-01-01T02:11:20Z",
  "note": "Estimates are FMP current values at retrieval time - NOT a frozen point-in-time consensus snapshot.",
  "events": [
+  {
+   "symbol": "BAC",
+   "date": "2027-01-15",
+   "epsActual": null,
+   "epsEstimated": 1.09,
+   "revenueActual": null,
+   "revenueEstimated": 30231330000,
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "symbol": "UNH",
+   "date": "2027-01-15",
+   "epsActual": null,
+   "epsEstimated": 2.42,
+   "revenueActual": null,
+   "revenueEstimated": 112836300000,
+   "lastUpdated": "2026-12-27"
+  },
   {
    "symbol": "C",
    "date": "2027-01-14",
@@ -15,7 +33,7 @@
    "symbol": "JPM",
    "date": "2027-01-14",
    "epsActual": null,
-   "epsEstimated": 5.82,
+   "epsEstimated": 5.81,
    "revenueActual": null,
    "revenueEstimated": 51018090000,
    "lastUpdated": "2026-12-31"
